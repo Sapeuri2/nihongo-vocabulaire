@@ -1,6 +1,6 @@
 // Contrôles propres à l'appli de vocabulaire, lancés automatiquement par tools/verifier.mjs (moteur).
 // Chaque leçon a un champ words = [{ jp, kana, fr, ex, exFr }].
-import { readFileSync } from 'node:fs';
+import { readFileSync, existsSync } from 'node:fs';
 import { KANJI } from './kanji.mjs';
 
 const root = new URL('../', import.meta.url);
@@ -50,8 +50,30 @@ for (const file of manifest.blocks) {
   checkKanji(`${b.id} examen`, b.examTest || []);
 }
 
-// Questions de la bulle « い/な » (js/memo.js).
-checkKanji('data/rappels.json', read('data/rappels.json'));
+// Questions de la bulle « い/な » (js/memo.js), tant que le fichier existe.
+if (existsSync(new URL('data/rappels.json', root))) checkKanji('data/rappels.json', read('data/rappels.json'));
+
+// Rappels surprise N4 (bouton ⚡ du moteur) : kanji et forme des questions.
+// Écrits avec tools/contenu/rappels_n4.py (qui contrôle aussi la couverture des leçons).
+if (existsSync(new URL('data/rappels-n4.json', root))) {
+  const r = read('data/rappels-n4.json');
+  checkKanji('data/rappels-n4.json', r);
+  const ids = new Set();
+  for (const q of r.questions || []) {
+    const at = `rappels-n4 ${q.id}`;
+    if (!/^v4-r\d{3}$/.test(q.id || '') || ids.has(q.id)) err(at, 'id manquant, mal formé ou en double');
+    ids.add(q.id);
+    const nb = (q.jp || '').split('＿').length - 1;
+    const ch = q.choices || [];
+    if (ch.length < 2 || ch.length > 4) err(at, '2 à 4 choix');
+    if (!(q.a >= 0 && q.a < ch.length)) err(at, 'a hors des choix');
+    if (nb >= 2 && ch.some(c => !Array.isArray(c) || c.length !== nb)) err(at, `chaque choix doit avoir ${nb} morceaux`);
+    const vus = ch.map(c => plain([].concat(c).join(' / ')));
+    if (new Set(vus).size !== vus.length) err(at, 'deux choix identiques sans furigana');
+    if (!q.q || !q.fr || !q.explain) err(at, 'q, fr et explain obligatoires');
+    if (!Array.isArray(q.notions) || q.notions.length < 2) err(at, 'au moins 2 notions');
+  }
+}
 
 if (errors.length) {
   console.error(errors.join('\n'));

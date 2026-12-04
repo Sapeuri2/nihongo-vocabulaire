@@ -1,0 +1,102 @@
+{ "niveau": "N4", "questions": [
+  {
+    "id": "v4-r001",
+    "q": "Complète les deux trous.",
+    "jp": "{電車|でんしゃ}の{中|なか}でさいふを＿。それで、{帰|かえ}りのきっぷが＿。",
+    "choices": [["おとしてしまいました", "{買|か}えませんでした"], ["おちてしまいました", "{買|か}えませんでした"], ["おとしておきました", "{買|か}えませんでした"], ["おとしてしまいました", "{買|か}いませんでした"]],
+    "a": 0,
+    "fr": "J'ai perdu mon portefeuille dans le train. Du coup, je n'ai pas pu acheter mon billet de retour.",
+    "explain": "**さいふを** : を demande le verbe transitif **おとす** (faire tomber, perdre) ; おちる (tomber tout seul) se construit avec が. **〜てしまいました** = c'est arrivé, et c'est regrettable ; 〜ておきました = fait exprès, à l'avance : absurde pour un portefeuille perdu. Avec **きっぷが**, il faut le potentiel **{買|か}えませんでした** (je n'ai pas pu) ; {買|か}いませんでした demanderait を et voudrait dire « je ne l'ai pas acheté ».",
+    "notions": ["おちる / おとす", "〜てしまう / 〜ておく", "potentiel + が"]
+  },
+  {
+    "id": "v4-r002",
+    "q": "Complète les deux trous.",
+    "jp": "このしりょうは{字|じ}が＿て、なかなか＿。",
+    "choices": [["こまかく", "{読|よ}めません"], ["こまかく", "{読|よ}めます"], ["こまかい", "{読|よ}めません"], ["やわらかく", "{読|よ}めません"]],
+    "a": 0,
+    "fr": "Les caractères de ce document sont tout petits, j'ai du mal à le lire.",
+    "explain": "**なかなか + négatif** = « pas facilement » : なかなか{読|よ}めません. Avec une forme affirmative, なかなか veut dire « assez, plutôt » : なかなか{読|よ}めます contredit « les caractères sont petits ». Adjectif en い + て : こまか**い** → こまか**くて** (jamais こまかいて). やわらかい (mou, tendre) ne se dit pas de caractères.",
+    "notions": ["なかなか〜ない", "adjectif en い + て", "potentiel"]
+  },
+  {
+    "id": "v4-r003",
+    "q": "Tu parles à ton patron. Complète la phrase.",
+    "jp": "{社長|しゃちょう}、ハワイ{旅行|りょこう}のお{写真|しゃしん}を＿もよろしいでしょうか。",
+    "choices": ["はいけんして", "ごらんになって", "はいけんになって", "{見|み}られて"],
+    "a": 0,
+    "fr": "Monsieur le président, puis-je regarder les photos de votre voyage à Hawaï ?",
+    "explain": "お{写真|しゃしん} : les photos du président. C'est **moi** qui les regarde : verbe de modestie **はいけんする** → はいけんしてもよろしいでしょうか (〜てもいい, en très poli). ごらんになる est un verbe de respect : pour ce que fait le président, jamais pour moi. はいけんになる mélange les deux et n'existe pas. {見|み}られる (respect en 〜られる) ne s'emploie pas non plus pour soi.",
+    "notions": ["はいけんする / ごらんになる", "〜てもよろしいでしょうか"]
+  },
+  {
+    "id": "v4-r004",
+    "q": "Complète les deux trous.",
+    "jp": "{明日|あした}、{田中|たなか}{先生|せんせい}が{東京|とうきょう}に＿ので、{私|わたし}が{駅|えき}までおむかえに＿。",
+    "choices": [["いらっしゃる", "まいります"], ["まいる", "いらっしゃいます"], ["いらっしゃる", "いらっしゃいます"], ["まいる", "まいります"]],
+    "a": 0,
+    "fr": "Demain, le professeur Tanaka vient à Tokyo, alors j'irai le chercher à la gare.",
+    "explain": "Le professeur vient : verbe de **respect** **いらっしゃる**. Moi, je vais le chercher : verbe de **modestie** **まいります** (おむかえに{行|い}きます → おむかえにまいります). Le respect ne s'emploie jamais pour soi, la modestie jamais pour le professeur : les trois autres choix inversent ou mélangent les deux.",
+    "notions": ["いらっしゃる (respect)", "まいる (modestie)", "むかえに{行|い}く"]
+  },
+  {
+    "id": "v4-r005",
+    "q": "Complète les deux trous.",
+    "jp": "{天気|てんき}よほうでは{一日中|いちにちじゅう}{晴|は}れると{言|い}っていました。＿、{午後|ごご}から{急|きゅう}に{雨|あめ}が{降|ふ}り＿。",
+    "choices": [["しかし", "{出|だ}しました"], ["それで", "{出|だ}しました"], ["それに", "{出|だ}しました"], ["しかし", "つづけました"]],
+    "a": 0,
+    "fr": "La météo avait annoncé du beau temps toute la journée. Pourtant, l'après-midi, il s'est mis à pleuvoir d'un coup.",
+    "explain": "Ce qui arrive est le **contraire** de ce qu'on attendait : **しかし** (pourtant). それで annonce une conséquence (« du coup ») et それに ajoute une information (« en plus ») : aucun des deux ne marque l'opposition. **〜{出|だ}す** = se mettre soudain à : il va avec **{急|きゅう}に**. 〜つづける (continuer à) ne va pas avec un changement soudain.",
+    "notions": ["しかし / それで / それに", "〜{出|だ}す", "{急|きゅう}に"]
+  },
+  {
+    "id": "v4-r006",
+    "q": "Complète la phrase.",
+    "jp": "この{町|まち}の{人口|じんこう}が、{十年|じゅうねん}で{二|に}ばいに＿。",
+    "choices": ["ふえました", "ふやしました", "へりました", "{上|あ}げました"],
+    "a": 0,
+    "fr": "La population de cette ville a doublé en dix ans.",
+    "explain": "**〜ばいにふえる** = être multiplié par … ({二|に}ばい = deux fois plus). La population augmente toute seule (が) : verbe intransitif **ふえる**. ふやす et {上|あ}げる sont transitifs : il faudrait quelqu'un qui augmente quelque chose (を). へる (diminuer) contredit « deux fois plus ».",
+    "notions": ["〜ばい", "ふえる / ふやす", "が + intransitif"]
+  },
+  {
+    "id": "v4-r007",
+    "q": "Complète les deux trous.",
+    "jp": "ぐあいが＿なら、{今日|きょう}は{早|はや}く＿ほうがいいですよ。",
+    "choices": [["{悪|わる}い", "{帰|かえ}った"], ["{悪|わる}い", "{帰|かえ}らなかった"], ["{悪|わる}い", "{帰|かえ}って"], ["いい", "{帰|かえ}った"]],
+    "a": 0,
+    "fr": "Si tu ne te sens pas bien, tu ferais mieux de rentrer tôt aujourd'hui.",
+    "explain": "Conseil : **〜たほうがいい** (forme en た + ほうがいい). Au négatif, on dit 〜**ない**ほうがいい, jamais 〜なかったほうがいい. La forme en て ne se combine pas avec ほうがいい. ぐあいが**いい** (on va bien) ne justifie pas de rentrer.",
+    "notions": ["ぐあい", "〜たほうがいい", "〜なら"]
+  },
+  {
+    "id": "v4-r008",
+    "q": "Complète les deux trous.",
+    "jp": "この{薬|くすり}を{飲|の}めば、＿{三日|みっか}でかぜが＿でしょう。",
+    "choices": [["きっと", "なおる"], ["きっと", "なおす"], ["ぜひ", "なおる"], ["なかなか", "なおる"]],
+    "a": 0,
+    "fr": "Si tu prends ce médicament, ton rhume guérira sûrement en trois jours.",
+    "explain": "**かぜが** : le rhume guérit tout seul → verbe intransitif **なおる** ; なおす (réparer, soigner quelque chose) demande を. **きっと** (sûrement) va avec **〜でしょう**. ぜひ sert à un souhait ou une invitation (ぜひ{来|き}てください), pas à une prévision. なかなか + affirmatif veut dire « assez » : ça ne va pas avec « guérira en trois jours ».",
+    "notions": ["なおる / なおす", "きっと〜でしょう", "〜ば"]
+  },
+  {
+    "id": "v4-r009",
+    "q": "Complète les deux trous.",
+    "jp": "{牛肉|ぎゅうにく}を＿、かたくて{食|た}べ＿です。",
+    "choices": [["やきすぎて", "にくい"], ["やきすぎて", "やすい"], ["やけすぎて", "にくい"], ["やきながら", "にくい"]],
+    "a": 0,
+    "fr": "J'ai trop fait cuire le bœuf : il est dur, difficile à manger.",
+    "explain": "**やく** (faire griller) + **すぎる** → やきすぎる (trop cuire). Avec **を**, c'est le transitif やく ; やける (ça cuit) ne prend pas を. Viande dure → **{食|た}べにくい** (difficile à manger) ; 〜やすい (facile à) contredit かたくて. 〜ながら (en même temps que) n'explique pas pourquoi la viande est dure.",
+    "notions": ["〜すぎる", "〜にくい / 〜やすい", "やく / やける"]
+  },
+  {
+    "id": "v4-r010",
+    "q": "Complète la phrase.",
+    "jp": "{先週|せんしゅう}、{友|とも}だちが{私|わたし}の{引|ひ}っこしを＿。ほんとうにうれしかったです。",
+    "choices": ["てつだってくれました", "てつだってあげました", "てつだってさしあげました", "てつだわれました"],
+    "a": 0,
+    "fr": "La semaine dernière, mon ami m'a aidé à déménager. J'étais vraiment content.",
+    "explain": "Quelqu'un fait quelque chose **pour moi** ({私|わたし}の{引|ひ}っこし) et c'est lui le sujet (が) : **〜てくれる**. 〜てあげる, c'est rendre service à quelqu'un d'autre que moi ; さしあげる en est la forme de modestie, faux pour la même raison. てつだわれる (passif) ne va pas avec {友|とも}だちが … を.",
+    "notions": ["てつだう", "〜てくれる / 〜てあげる", "passif"]
+  }
+] }
