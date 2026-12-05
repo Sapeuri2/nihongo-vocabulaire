@@ -1642,6 +1642,192 @@ R(179, ["v4-75"], UN,
   ["わけ", "proposition relative", "〜てください"])
 
 
+# ---------------------------------------------------------------- bloc 16 (leçons 76 à 80)
+R(180, ["v4-76"], UN,
+  "{今|いま}、なくしたかさを＿いるところです。",
+  ["さがして", "しらべて", "さがす"],
+  "Je suis justement en train de chercher le parapluie que j'ai perdu.",
+  "Chercher un **objet** perdu : **さがす** ; しらべる, c'est chercher une information. "
+  "**〜ているところ** = être en train de (forme en て + いるところ).",
+  ["さがす / しらべる", "〜ているところ"])
+
+R(181, ["v4-76"], DEUX,
+  "この{歌|うた}を{聞|き}く＿、{国|くに}の{家族|かぞく}を＿。",
+  [["と", "{思|おも}い{出|だ}します"],
+   ["と", "おぼえます"],
+   ["のに", "{思|おも}い{出|だ}します"]],
+  "Quand j'écoute cette chanson, je pense à ma famille restée au pays.",
+  "Ce qui arrive **à chaque fois** : **〜と** (forme du dictionnaire + と). のに (pourtant) n'a pas de sens. "
+  "Se rappeler, penser à : **{思|おも}い{出|だ}す** ; おぼえる veut dire apprendre par cœur.",
+  ["〜と (à chaque fois)", "{思|おも}い{出|だ}す / おぼえる"])
+
+R(182, ["v4-76"], DEUX,
+  "{新|あたら}しい{仕事|しごと}＿なれる＿、{三|さん}か{月|げつ}かかりました。",
+  [["に", "まで"],
+   ["を", "まで"],
+   ["に", "までに"],
+   ["に", "から"]],
+  "Il m'a fallu trois mois pour m'habituer à mon nouveau travail.",
+  "**〜になれる** = s'habituer à. Le temps qu'il faut **jusqu'à** ce que ça arrive : **〜まで** + かかる. "
+  "までに marque une date limite, から un point de départ.",
+  ["〜になれる", "〜まで + かかる"])
+
+R(183, ["v4-76"], UN,
+  "このアパートでは、{犬|いぬ}やねこを＿もいいですか。",
+  ["かって", "{買|か}って", "うえて"],
+  "Dans cet appartement, on a le droit d'avoir un chien ou un chat ?",
+  "Avoir un animal chez soi : **かう** (avoir un animal), même son que {買|か}う (acheter) : on ne demande pas la permission d'acheter un chien **dans** l'appartement. "
+  "うえる = planter. **〜てもいいですか** = demander la permission.",
+  ["かう (animal) / {買|か}う", "〜てもいいですか"])
+
+R(184, ["v4-76"], DEUX,
+  "このくつが{足|あし}に＿かどうか、はいて＿もいいですか。",
+  [["{合|あ}う", "みて"],
+   ["{会|あ}う", "みて"],
+   ["{合|あ}う", "おいて"]],
+  "Je peux essayer ces chaussures pour voir si elles me vont ?",
+  "Aller bien, être à la bonne taille : **〜に{合|あ}う** ; {会|あ}う = rencontrer quelqu'un. **〜かどうか** = si … ou non. "
+  "**〜てみる** = essayer ; 〜ておく (à l'avance) ne va pas.",
+  ["{合|あ}う / {会|あ}う", "〜かどうか", "〜てみる"])
+
+R(185, ["v4-77"], UN,
+  "{宿題|しゅくだい}をわすれて、{先生|せんせい}に＿。",
+  ["しかられました", "しかりました", "ほめられました"],
+  "J'ai oublié mes devoirs, et le professeur m'a grondé.",
+  "Le professeur gronde, moi je subis : **passif** (〜に + しかられる). しかりました dirait que c'est moi qui gronde. "
+  "On n'est pas félicité (ほめられる) pour un oubli.",
+  ["passif", "しかる / ほめる"])
+
+R(186, ["v4-77"], UN,
+  "{明日|あした}、{子|こ}どもを{病院|びょういん}へ＿{行|い}きます。",
+  ["つれて", "{持|も}って", "つれって"],
+  "Demain, j'emmène mon enfant à l'hôpital.",
+  "Emmener **une personne** : **つれて{行|い}く** ; {持|も}って{行|い}く, c'est pour un objet. "
+  "つれる est du groupe 2 : つれ**て**.",
+  ["つれて{行|い}く / {持|も}って{行|い}く", "forme en て (groupe 2)"])
+
+R(187, ["v4-77"], UN,
+  "{分|わ}からないことがあったら、えんりょ＿{聞|き}いてください。",
+  ["しないで", "しなくて", "して"],
+  "S'il y a quelque chose que tu ne comprends pas, n'hésite pas à demander.",
+  "**えんりょしないで** = sans te gêner (〜ないで + action). えんりょしなくて ne se combine pas avec une demande, "
+  "et えんりょして (en te retenant) dit le contraire. **〜たら** = s'il y a…",
+  ["えんりょしないで", "〜ないで + action", "〜たら"])
+
+R(188, ["v4-77"], UN,
+  "かさを{電車|でんしゃ}にわすれた＿に{気|き}がついたのは、{家|いえ}に{着|つ}いてからでした。",
+  ["こと", "もの", "ところ"],
+  "Je ne me suis rendu compte que j'avais oublié mon parapluie dans le train qu'une fois arrivé chez moi.",
+  "**〜ことに{気|き}がつく** = se rendre compte **que** … (こと transforme la phrase en nom). "
+  "もの (objet) et ところ (endroit) ne reprennent pas un fait. **〜てから** = après.",
+  ["〜ことに{気|き}がつく", "〜てから", "〜のは〜だ"])
+
+R(189, ["v4-77", "v4-55"], UN,
+  "このじしょは、{日本語|にほんご}の{勉強|べんきょう}にきっと＿と{思|おも}いますよ。",
+  ["やくに{立|た}つ", "やくを{立|た}つ", "やくに{立|た}ちて"],
+  "Je pense que ce dictionnaire te sera sûrement utile pour étudier le japonais.",
+  "Expression fixe : **〜にやくに{立|た}つ** (être utile pour). **きっと〜と{思|おも}う** : forme simple devant と. "
+  "{立|た}つ est du groupe 1 : {立|た}ちて n'existe pas.",
+  ["やくに{立|た}つ", "きっと〜と{思|おも}う"])
+
+R(190, ["v4-77"], UN,
+  "{雨|あめ}に＿ないように、かさを{持|も}って{行|い}きなさい。",
+  ["ぬれ", "ぬら", "ぬれて"],
+  "Prends un parapluie pour ne pas te faire mouiller par la pluie.",
+  "**ぬれる** (se mouiller) est du groupe 2 : forme en ない → ぬれない. **〜ないように** = pour ne pas.",
+  ["ぬれる", "〜ないように", "〜なさい"])
+
+R(191, ["v4-78"], UN,
+  "かぜをひいているんですから、＿をしないで{休|やす}んでください。",
+  ["むり", "{不便|ふべん}", "きけん"],
+  "Tu as un rhume, alors ne force pas et repose-toi.",
+  "**むりをする** = forcer, en faire trop : むりをしないで = ne force pas. "
+  "{不便|ふべん} (pas pratique) et きけん (danger) ne se construisent pas avec をする. **〜んですから** donne la raison.",
+  ["むりをする", "〜ないで", "〜んですから"])
+
+R(192, ["v4-78"], UN,
+  "{田中|たなか}さんが{会議|かいぎ}におくれるのは＿ですね。いつも{早|はや}く{来|く}るのに。",
+  ["めずらしい", "すばらしい", "ねむい"],
+  "C'est rare que M. Tanaka soit en retard à une réunion. D'habitude il arrive tôt.",
+  "Ce qui n'arrive presque jamais : **めずらしい**. Être en retard n'est pas すばらしい (formidable), et ねむい (avoir sommeil) ne qualifie pas un fait. "
+  "**〜のに** en fin de phrase : « alors que d'habitude… ».",
+  ["めずらしい", "〜のは", "〜のに"])
+
+R(193, ["v4-78"], UN,
+  "{昨日|きのう}おそくまで{起|お}きていたので、{授業|じゅぎょう}{中|ちゅう}ずっとねむ＿。",
+  ["かったです", "いでした", "りました"],
+  "J'étais resté debout tard hier, alors j'ai eu sommeil pendant tout le cours.",
+  "**ねむい** est un adjectif en い : passé poli ねむ**かったです** (jamais 〜いでした). "
+  "ねむりました vient du verbe ねむる (dormir) : on ne dort pas « en cours » si on a sommeil.",
+  ["ねむい / ねむる", "passé des adjectifs en い", "〜{中|ちゅう}"])
+
+R(194, ["v4-79"], UN,
+  "{日本語|にほんご}は、{田中|たなか}{先生|せんせい}＿おそわりました。",
+  ["に", "を", "が"],
+  "J'ai appris le japonais avec le professeur Tanaka.",
+  "Apprendre **de** quelqu'un : **〜におそわる** (comme 〜に{習|なら}う). を marque déjà la matière ({日本語|にほんご}), "
+  "et le professeur n'est pas le sujet : c'est lui qui enseigne ({教|おし}える).",
+  ["〜におそわる / {教|おし}える", "particules に / を"])
+
+R(195, ["v4-79"], UN,
+  "{仕事|しごと}が＿ら、{飲|の}みに{行|い}きませんか。",
+  ["すんだ", "{住|す}んだ", "すむ"],
+  "Quand tu auras fini le travail, ça te dit d'aller boire un verre ?",
+  "Le travail **se termine** : **すむ** (se terminer), même son que {住|す}む (habiter). "
+  "**〜たら** se forme sur la forme en た : すんだら.",
+  ["すむ / {住|す}む", "〜たら", "radical + に{行|い}く"])
+
+R(196, ["v4-79"], UN,
+  "{駅|えき}で{友|とも}だちと＿から、{一人|ひとり}で{買|か}い{物|もの}をしました。",
+  ["わかれて", "わけて", "わかって"],
+  "Après avoir quitté mon ami à la gare, j'ai fait les courses seul.",
+  "Se quitter : **〜とわかれる**. わける (partager, séparer quelque chose) demande を ; わかる (comprendre) n'a pas de sens. "
+  "**〜てから** = après.",
+  ["わかれる / わける", "〜てから"])
+
+R(197, ["v4-79"], UN,
+  "{兄|あに}が{駅|えき}まで{車|くるま}に＿くれました。",
+  ["{乗|の}せて", "{乗|の}って", "{降|お}ろして"],
+  "Mon grand frère m'a emmené en voiture jusqu'à la gare.",
+  "Faire monter quelqu'un dans sa voiture : **{乗|の}せる** + 〜てくれる (pour moi). "
+  "{乗|の}って くれる dirait que mon frère est monté pour moi. {降|お}ろす (déposer) ne va pas avec 〜まで{車|くるま}に.",
+  ["{乗|の}せる / {乗|の}る", "〜てくれる"])
+
+R(198, ["v4-79"], DEUX,
+  "かぎは、＿かばんに{入|い}れた＿です。",
+  [["たしか", "はず"],
+   ["たしか", "ため"],
+   ["ぜひ", "はず"]],
+  "La clé, si je me souviens bien, je l'ai normalement mise dans mon sac.",
+  "**たしか** = si je me souviens bien ; **〜はずだ** = normalement, logiquement. "
+  "ため (but, cause) ne finit pas cette phrase ; ぜひ sert aux souhaits.",
+  ["たしか", "〜はずだ"])
+
+R(199, ["v4-79", "v4-68"], UN,
+  "この{町|まち}は{工業|こうぎょう}が＿で、{大|おお}きい{工場|こうじょう}がたくさんあります。",
+  ["さかん", "きけん", "しつれい", "てきとう"],
+  "L'industrie est florissante dans cette ville, il y a beaucoup de grandes usines.",
+  "Une activité très développée dans un lieu : **さかん**. きけん (dangereux), しつれい (impoli) et てきとう (approprié) "
+  "n'expliquent pas qu'il y ait beaucoup d'usines.",
+  ["さかん", "adjectif en な + で"])
+
+R(200, ["v4-79", "v4-63"], UN,
+  "じしんで{家|いえ}が＿のが{分|わ}かりました。",
+  ["ゆれている", "ゆらしている", "ゆれて"],
+  "J'ai senti la maison trembler à cause du séisme.",
+  "La maison tremble d'elle-même : intransitif **ゆれる** + 〜ている ; ゆらす (secouer quelque chose) demande を. "
+  "**〜のが{分|わ}かる** : forme simple + の.",
+  ["ゆれる / ゆらす", "〜のが{分|わ}かる", "じしん"])
+
+R(201, ["v4-80"], UN,
+  "{二人|ふたり}は{子|こ}どものころから、ずっと{手紙|てがみ}を{送|おく}り＿います。",
+  ["{合|あ}って", "すぎて", "やすくて"],
+  "Ces deux-là s'écrivent des lettres depuis qu'ils sont enfants.",
+  "**radical + {合|あ}う** = l'un à l'autre (réciproque) : {送|おく}り{合|あ}っている. "
+  "〜すぎる (trop) et 〜やすい (facile à) ne disent pas l'échange.",
+  ["〜{合|あ}う", "〜ている", "ずっと"])
+
+
 # ---------------------------------------------------------------- contrôles et écriture
 def plain(s): return re.sub(r'\{([^|{}]+)\|[^{}]+\}', r'\1', s or '').replace('**', '').replace('==', '')
 def stem(jp):

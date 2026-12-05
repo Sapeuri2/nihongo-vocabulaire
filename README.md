@@ -65,6 +65,7 @@ python3 -m http.server 8000
 4. Le bloc qui précède un examen (blocs 2, 4, 6…) reçoit aussi ses questions de réflexion dans `examTest`.
 
 Les identifiants (leçons, exercices) ne doivent jamais changer une fois publiés : la progression y est rattachée.
+Rappels surprise N4 (bouton ⚡) : `data/rappels-n4.json`, écrit avec `python3 tools/contenu/rappels_n4.py data/rappels-n4.json --complet` (au moins 3 questions par leçon, ids `v4-rNNN` à ne jamais renuméroter).
 N5 : leçons `v5-01`…`v5-40`, blocs `v5-b01`…`v5-b08`. N4 : leçons `v4-41`…`v4-80`, blocs `v4-b09`…`v4-b16`, questions d'examen `v4-x05`…`v4-x08`.
 
 ### Format d'une leçon
