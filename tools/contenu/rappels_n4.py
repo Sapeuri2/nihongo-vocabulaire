@@ -592,6 +592,663 @@ R(59, ["v4-50"], UN,
   ["〜のは (nominalisation)", "あぶない", "しんごう"])
 
 
+# ---------------------------------------------------------------- bloc 11 (leçons 51 à 55)
+R(60, ["v4-51"], DEUX,
+  "{兄|あに}は{銀行|ぎんこう}＿つとめて＿。",
+  [["に", "います"],
+   ["を", "います"],
+   ["に", "あります"]],
+  "Mon grand frère travaille dans une banque.",
+  "**〜につとめる** = travailler pour (une entreprise) : particule **に**. "
+  "Situation qui dure : **〜ている** (つとめています). 〜てある décrit le résultat d'une action faite sur un objet, pas un emploi.",
+  ["〜につとめる", "〜ている"])
+
+R(61, ["v4-51", "v4-80"], UN,
+  "{部長|ぶちょう}は{今|いま}、しゅっちょう＿で、{会社|かいしゃ}にいません。",
+  ["{中|ちゅう}", "{目|め}", "{料|りょう}"],
+  "Le chef est en voyage d'affaires en ce moment, il n'est pas au bureau.",
+  "**nom + {中|ちゅう}** = en cours de … : しゅっちょう{中|ちゅう}. **で** donne ici la raison de l'absence. "
+  "〜{目|め} (rang) et 〜{料|りょう} (frais) n'ont pas de sens avec しゅっちょう.",
+  ["〜{中|ちゅう}", "で (raison)", "しゅっちょう"])
+
+R(62, ["v4-51"], UN,
+  "{今日|きょう}は{仕事|しごと}が{多|おお}いので、ざんぎょうし＿。",
+  ["なければなりません", "なくてもいいです", "てはいけません", "ないでください"],
+  "Aujourd'hui, j'ai beaucoup de travail, je dois faire des heures supplémentaires.",
+  "Beaucoup de travail → obligation : **〜なければなりません**. "
+  "なくてもいい (pas besoin), てはいけない (interdit) et ないでください (s'il vous plaît, ne … pas) contredisent la raison.",
+  ["〜なければならない", "〜ので", "ざんぎょう"])
+
+R(63, ["v4-51"], UN,
+  "{会議|かいぎ}の{前|まえ}に、しりょうをコピーして＿ください。",
+  ["おいて", "あって", "いて"],
+  "Avant la réunion, fais des photocopies des documents, s'il te plaît.",
+  "Faire **à l'avance** en vue de quelque chose : **〜ておく** → コピーしておいてください. "
+  "〜てある (résultat visible) ne se met pas à l'impératif poli. コピーしていてください veut dire « reste en train de photocopier ».",
+  ["〜ておく", "〜の{前|まえ}に"])
+
+R(64, ["v4-51", "v4-74"], UN,
+  "{父|ちち}は{来年|らいねん}、{会社|かいしゃ}を＿つもりです。",
+  ["やめる", "やめた", "やめて"],
+  "Mon père compte quitter son entreprise l'an prochain.",
+  "**〜つもり** (intention) se met après la forme **du dictionnaire** : やめるつもり. "
+  "やめたつもり veut dire « croire avoir quitté » : faux avec {来年|らいねん}. やめる + を = quitter (un travail).",
+  ["〜つもり", "やめる"])
+
+R(65, ["v4-52"], UN,
+  "{試験|しけん}にごうかく＿、{毎日|まいにち}{勉強|べんきょう}しています。",
+  ["できるように", "できるために", "できたように"],
+  "J'étudie tous les jours pour pouvoir réussir l'examen.",
+  "Après un **potentiel** (できる) ou un verbe qu'on ne contrôle pas, le but s'exprime avec **〜ように**, pas ために. "
+  "Devant ように, pas de forme passée.",
+  ["〜ように / 〜ために", "ごうかくする", "potentiel"])
+
+R(66, ["v4-52"], UN,
+  "{大学|だいがく}を＿から、{日本|にほん}にりゅうがくしたいです。",
+  ["そつぎょうして", "そつぎょうする", "そつぎょうし"],
+  "Après avoir fini l'université, je veux aller étudier au Japon.",
+  "**〜てから** = après avoir … : forme en て + から. そつぎょうするから dirait « parce que je termine », et le radical seul ne se combine pas avec から.",
+  ["〜てから", "そつぎょう / りゅうがく", "〜たい"])
+
+R(67, ["v4-52"], UN,
+  "{明日|あした}の{授業|じゅぎょう}の＿を、{今日|きょう}しておきます。",
+  ["よしゅう", "ふくしゅう", "そつぎょう"],
+  "Aujourd'hui, je prépare le cours de demain.",
+  "Travailler un cours **avant** qu'il ait lieu : **よしゅう** ; ふくしゅう, c'est réviser **après** le cours. "
+  "**〜ておく** = faire à l'avance, ce qui va avec よしゅう.",
+  ["よしゅう / ふくしゅう", "〜ておく"])
+
+R(68, ["v4-52", "v4-55"], DEUX,
+  "{今月|こんげつ}の{試験|しけん}は、{先月|せんげつ}＿ずっといい＿でした。",
+  [["より", "てん"],
+   ["ほど", "てん"],
+   ["より", "せいと"],
+   ["まで", "てん"]],
+  "À l'examen de ce mois-ci, j'ai eu une bien meilleure note que le mois dernier.",
+  "**Aより ずっと〜** = bien plus … que A. ほど ne s'emploie qu'avec un négatif. "
+  "La note d'un examen : **てん** ; せいと (élève) n'a pas de sens ici.",
+  ["より + ずっと", "てん"])
+
+R(69, ["v4-52"], UN,
+  "{大学|だいがく}では、{日本|にほん}のれきし＿{研究|けんきゅう}しています。",
+  ["について", "にとって", "によって"],
+  "À l'université, je fais des recherches sur l'histoire du Japon.",
+  "Le sujet d'une recherche, d'un exposé : **〜について** (au sujet de). "
+  "〜にとって = pour (du point de vue de) ; 〜によって = selon, par.",
+  ["〜について", "{研究|けんきゅう}する", "れきし"])
+
+R(70, ["v4-53", "v4-51"], UN,
+  "{田中|たなか}さんに、しりょうをコピーする＿たのみました。",
+  ["ように", "ために", "ので"],
+  "J'ai demandé à M. Tanaka de photocopier les documents.",
+  "Demander à quelqu'un **de faire** quelque chose : **〜ようにたのむ**. "
+  "ために dirait que c'est moi qui demande « pour photocopier », ので en ferait une cause.",
+  ["〜ようにたのむ", "しりょう"])
+
+R(71, ["v4-53"], DEUX,
+  "{友|とも}だちにパーティーに＿が、{用事|ようじ}があったので＿。",
+  [["さそわれました", "ことわりました"],
+   ["さそいました", "ことわりました"],
+   ["さそわれました", "ことわられました"],
+   ["さそわれました", "たのみました"]],
+  "Un ami m'a invité à une fête, mais j'avais quelque chose de prévu, alors j'ai refusé.",
+  "**{友|とも}だちに** + passif : c'est l'ami qui invite, moi qui suis invité → **さそわれました**. "
+  "J'avais un empêchement → **ことわる** (refuser poliment). ことわられる (passif) : on m'aurait refusé ; たのむ (demander) n'a pas de sens.",
+  ["passif", "ことわる", "〜が (mais)"])
+
+R(72, ["v4-53", "v4-51"], UN,
+  "{部長|ぶちょう}に、{会議|かいぎ}は{三時|さんじ}からだと＿おいてください。",
+  ["つたえて", "つたわって", "{知|し}って"],
+  "Dis au chef, s'il te plaît, que la réunion est à trois heures.",
+  "Transmettre un message : **〜に〜とつたえる** (transitif) + **〜ておく**. "
+  "つたわる (le message passe tout seul) ne prend pas de complément. {知|し}っておく (prendre connaissance) n'a pas de destinataire に.",
+  ["つたえる / つたわる", "〜と (citation)", "〜ておく"])
+
+R(73, ["v4-53"], UN,
+  "まちがえたのは{私|わたし}なので、{私|わたし}が＿。",
+  ["あやまります", "あやまられます", "ことわります", "たのみます"],
+  "C'est moi qui me suis trompé, alors c'est moi qui vais m'excuser.",
+  "C'est ma faute → **あやまる** (s'excuser). あやまられる (passif) : on s'excuserait auprès de moi. "
+  "ことわる (refuser) et たのむ (demander) ne répondent pas à une erreur. **〜のは〜なので** met l'accent sur « moi ».",
+  ["あやまる", "〜のは〜だ (mise en relief)", "passif"])
+
+R(74, ["v4-53"], DEUX,
+  "{先週|せんしゅう}メールを{送|おく}ったのに、まだ＿が＿。",
+  [["へんじ", "{来|き}ません"],
+   ["へんじ", "{来|き}ます"],
+   ["あいさつ", "{来|き}ません"],
+   ["へんじ", "しません"]],
+  "J'ai envoyé un mail la semaine dernière, et pourtant je n'ai toujours pas de réponse.",
+  "**〜のに** + **まだ** annoncent un négatif : la réponse n'est **pas encore** arrivée → へんじが{来|き}ません. "
+  "あいさつ (salutation) n'est pas ce qu'on attend d'un mail. へんじがする ne se dit pas.",
+  ["へんじ", "〜のに", "まだ + négatif"])
+
+R(75, ["v4-54"], UN,
+  "{来年|らいねん}の{春|はる}、{日本|にほん}へ{行|い}く＿です。もうきっぷも{買|か}いました。",
+  ["よてい", "ばかり", "ところ"],
+  "Je dois partir au Japon au printemps prochain. J'ai déjà acheté le billet.",
+  "Un projet fixé (billet acheté) : **forme du dictionnaire + よていです**. "
+  "{行|い}くところ = sur le point de partir (maintenant), faux avec {来年|らいねん}. ばかり se met après la forme en た (〜たばかり).",
+  ["よてい", "〜ところ / 〜ばかり"])
+
+R(76, ["v4-54"], DEUX,
+  "{友|とも}だちと{会|あ}う＿をしていた＿、すっかりわすれてしまいました。",
+  [["やくそく", "のに"],
+   ["よやく", "のに"],
+   ["やくそく", "ので"],
+   ["やくそく", "から"]],
+  "J'avais rendez-vous avec un ami, et pourtant j'ai complètement oublié.",
+  "Un rendez-vous avec quelqu'un : **やくそく** ; よやく est une réservation (hôtel, restaurant). "
+  "Oublier **malgré** le rendez-vous : **〜のに**. ので et から feraient du rendez-vous la cause de l'oubli.",
+  ["やくそく / よやく", "〜のに", "すっかり"])
+
+R(77, ["v4-54"], "Tu parles à un client. Complète la phrase.",
+  "{来週|らいしゅう}の{月曜日|げつようび}は、ご＿がよろしいですか。",
+  ["{都合|つごう}", "よてい", "{用意|ようい}"],
+  "Lundi prochain, cela vous conviendrait-il ?",
+  "Demander poliment si un moment convient : **ご{都合|つごう}がよろしいですか** (都合がいい, en très poli). "
+  "よていがいい, {用意|ようい}がいい ne veulent pas dire « être disponible ».",
+  ["{都合|つごう}", "ご〜 / よろしい (poli)"])
+
+R(78, ["v4-54"], UN,
+  "＿{田中|たなか}さんから{電話|でんわ}がありましたよ。{五分|ごふん}ぐらい{前|まえ}です。",
+  ["さっき", "この{間|あいだ}", "さいきん", "{今度|こんど}"],
+  "M. Tanaka t'a appelé tout à l'heure. Il y a environ cinq minutes.",
+  "Il y a quelques minutes : **さっき**. この{間|あいだ} = l'autre jour (il y a quelques jours), さいきん = ces derniers temps, "
+  "{今度|こんど} = la prochaine fois : aucun ne va avec « il y a cinq minutes ».",
+  ["さっき / この{間|あいだ} / さいきん", "passé"])
+
+R(79, ["v4-54"], DEUX,
+  "ホテルの＿をキャンセルしたいのですが、{電話|でんわ}し＿か。",
+  [["よやく", "なければなりません"],
+   ["やくそく", "なければなりません"],
+   ["よやく", "てはいけません"]],
+  "Je voudrais annuler ma réservation d'hôtel : est-ce que je dois téléphoner ?",
+  "Hôtel → **よやく** (réservation) ; やくそく est une promesse entre personnes. "
+  "Je demande si c'est **obligatoire** : **〜なければなりませんか**. 〜てはいけませんか demande si c'est interdit : bizarre pour un appel.",
+  ["よやく / やくそく", "〜なければならない", "キャンセル"])
+
+R(80, ["v4-55"], DEUX,
+  "{日本|にほん}に{来|き}たら、＿{京都|きょうと}へ{行|い}って＿。",
+  [["ぜひ", "みてください"],
+   ["ぜひ", "みません"],
+   ["なかなか", "みてください"]],
+  "Si tu viens au Japon, va absolument voir Kyoto.",
+  "**ぜひ** (absolument) va avec une invitation ou un souhait : **〜てみてください** (essaie de…). "
+  "ぜひ ne se combine pas avec un négatif. なかなか demande un négatif et ne va pas avec une demande.",
+  ["ぜひ", "〜てみる", "〜たら"])
+
+R(81, ["v4-55", "v4-61"], DEUX,
+  "＿{雨|あめ}が{降|ふ}っ＿、{試合|しあい}は{来週|らいしゅう}にします。",
+  [["もし", "たら"],
+   ["もし", "ても"],
+   ["きっと", "たら"],
+   ["もし", "て"]],
+  "S'il pleut, on reporte le match à la semaine prochaine.",
+  "**もし〜たら** = si (hypothèse). もし〜ても (même si) rend la phrase illogique : on ne reporte pas « même s'il pleut ». "
+  "きっと (sûrement) ne s'emploie pas avec 〜たら. {降|ふ}って seul n'exprime pas la condition.",
+  ["もし〜たら", "〜ても", "〜にする"])
+
+R(82, ["v4-55"], UN,
+  "もう{十時|じゅうじ}ですね。＿{帰|かえ}りましょうか。",
+  ["そろそろ", "やっと", "とうとう", "ずっと"],
+  "Il est déjà dix heures. On ne rentrerait pas ?",
+  "**そろそろ** = il est bientôt temps : parfait avec une proposition (〜ましょうか). "
+  "やっと et とうとう (enfin, finalement) racontent un résultat, avec un passé. ずっと (tout le temps) ne va pas avec un départ.",
+  ["そろそろ", "〜ましょうか"])
+
+R(83, ["v4-55"], UN,
+  "{雨|あめ}が{降|ふ}ると{思|おも}っていましたが、＿{降|ふ}ってきました。",
+  ["やっぱり", "しっかり", "かならず", "ぜひ"],
+  "Je pensais qu'il allait pleuvoir, et effectivement il s'est mis à pleuvoir.",
+  "Ce qu'on avait prévu arrive : **やっぱり** (comme je le pensais). "
+  "しっかり (solidement), かならず (sans faute) et ぜひ (absolument) ne confirment pas une prévision. 〜てくる : ça commence.",
+  ["やっぱり", "〜てくる", "〜と{思|おも}う"])
+
+R(84, ["v4-55"], DEUX,
+  "くだもの＿{中|なか}で、＿りんごが{好|す}きです。",
+  [["の", "{特|とく}に"],
+   ["の", "ぜひ"],
+   ["が", "{特|とく}に"],
+   ["の", "きっと"]],
+  "Parmi les fruits, j'aime surtout les pommes.",
+  "**〜の{中|なか}で** = parmi … ; **{特|とく}に** = surtout, en particulier. "
+  "ぜひ (absolument) sert aux souhaits, きっと (sûrement) aux suppositions : ni l'un ni l'autre ne dit une préférence.",
+  ["〜の{中|なか}で", "{特|とく}に"])
+
+
+# ---------------------------------------------------------------- bloc 12 (leçons 56 à 60)
+R(85, ["v4-56"], UN,
+  "{白|しろ}いシャツがコーヒーで＿しまいました。",
+  ["よごれて", "よごして", "きたなくて"],
+  "Ma chemise blanche s'est tachée avec le café.",
+  "**シャツが** : elle se salit toute seule → intransitif **よごれる** + 〜てしまう (c'est regrettable). "
+  "よごす (salir quelque chose) demande を. きたない est un adjectif : きたなくてしまう n'existe pas.",
+  ["よごれる / よごす", "〜てしまう", "で (cause)"])
+
+R(86, ["v4-56"], DEUX,
+  "{使|つか}ったどうぐは、{引|ひ}き{出|だ}し＿しまって＿。",
+  [["に", "おいてください"],
+   ["を", "おいてください"],
+   ["で", "おいてください"]],
+  "Range les outils que tu as utilisés dans le tiroir, s'il te plaît.",
+  "Ranger **dans** un endroit : **〜にしまう** (comme 〜に{入|い}れる) ; を marque déjà どうぐ, で est le lieu d'une action. "
+  "**〜ておく** : faire pour que ce soit en ordre ensuite.",
+  ["〜にしまう", "〜ておく"])
+
+R(87, ["v4-56"], UN,
+  "テレビがこわれたので、{電気屋|でんきや}さんに＿もらいました。",
+  ["しゅうりして", "しゅうりされて", "しゅうりしに"],
+  "La télé est tombée en panne, je l'ai fait réparer par l'électricien.",
+  "Faire faire un travail par quelqu'un : **〜に〜てもらう** (forme en て). "
+  "Le passif しゅうりされて et しゅうりしに (pour réparer) ne se combinent pas avec もらう.",
+  ["しゅうりする", "〜てもらう"])
+
+R(88, ["v4-56"], UN,
+  "もえるごみは{火曜日|かようび}に{出|だ}してください。{月曜日|げつようび}に＿はいけません。",
+  ["{出|だ}して", "{出|だ}さなくて", "{出|だ}しても", "{出|で}て"],
+  "Les déchets combustibles se sortent le mardi. Il ne faut pas les sortir le lundi.",
+  "Interdiction : **〜てはいけない** → {出|だ}してはいけません. {出|だ}さなくてはいけない voudrait dire « il faut les sortir lundi » : contraire de la règle. "
+  "〜てもはいけない n'existe pas. {出|で}る (sortir soi-même) n'a pas d'objet.",
+  ["〜てはいけない / 〜なくてはいけない", "もえるごみ", "{出|だ}す / {出|で}る"])
+
+R(89, ["v4-56"], UN,
+  "{部屋|へや}を＿から、{出|で}かけなさい。",
+  ["かたづけて", "かたづいて", "かたづける"],
+  "Range ta chambre avant de sortir.",
+  "**〜てから** = après avoir … : forme en て. **{部屋|へや}を** : transitif **かたづける** ; かたづく (c'est rangé) ne prend pas を. "
+  "**〜なさい** = ordre (parent → enfant).",
+  ["かたづける", "〜てから", "〜なさい"])
+
+R(90, ["v4-57"], UN,
+  "このお{店|みせ}では、カード＿はらえません。げんきんだけです。",
+  ["で", "を", "に"],
+  "Dans ce magasin, on ne peut pas payer par carte. Seulement en espèces.",
+  "Le moyen de paiement : **で** (カードではらう). はらえる est le potentiel de はらう. "
+  "カードをはらう voudrait dire « payer la carte » ; に n'indique pas le moyen.",
+  ["で (moyen)", "potentiel", "〜だけ"])
+
+R(91, ["v4-57", "v4-65"], UN,
+  "{人気|にんき}のケーキは、もう＿になってしまいました。",
+  ["{売|う}り{切|き}れ", "{売|う}れ", "{売|う}って"],
+  "Le gâteau le plus populaire est déjà épuisé.",
+  "**{売|う}り{切|き}れ** est un nom (épuisé) → nom + **になる** + 〜てしまう. "
+  "{売|う}れ (radical) et {売|う}って ne se mettent pas devant になる.",
+  ["{売|う}り{切|き}れ", "nom + になる", "〜てしまう"])
+
+R(92, ["v4-57", "v4-72"], "Un vendeur parle à une cliente. Complète la phrase.",
+  "プレゼントですか。おつつみ＿か。",
+  ["しましょう", "になりましょう", "させましょう"],
+  "C'est pour offrir ? Voulez-vous que je fasse un paquet cadeau ?",
+  "Le vendeur propose de faire quelque chose **pour** la cliente : modestie **お + radical + する** → おつつみしましょうか. "
+  "お〜になる est le respect : pour ce que fait la cliente. させる (faire faire) n'a pas de sens ici.",
+  ["お〜する (modestie)", "つつむ", "〜ましょうか"])
+
+R(93, ["v4-57"], UN,
+  "{車|くるま}を{買|か}う＿、{毎月|まいつき}ちょきんしています。",
+  ["ために", "のに", "ながら"],
+  "J'économise tous les mois pour acheter une voiture.",
+  "But volontaire : **forme du dictionnaire + ために**. のに (pourtant) et ながら (en même temps) ne donnent pas de but.",
+  ["〜ために (but)", "ちょきんする"])
+
+R(94, ["v4-57", "v4-66"], DEUX,
+  "{電気|でんき}＿が{高|たか}くなったので、エアコンをあまり{使|つか}わない＿しています。",
+  [["{代|だい}", "ように"],
+   ["{代|だい}", "ために"],
+   ["ねだん", "ように"],
+   ["{代|だい}", "そうに"]],
+  "La facture d'électricité a augmenté, alors je fais attention à peu utiliser la clim.",
+  "Ce qu'on paie pour un service : **〜{代|だい}** ({電気代|でんきだい}) ; ねだん est le prix d'un objet. "
+  "**〜ないようにしている** = faire attention à ne pas…. ために et そうに ne forment pas cette expression.",
+  ["〜{代|だい}", "〜ようにする"])
+
+R(95, ["v4-58"], UN,
+  "{台所|だいどころ}から、カレーのいい＿がしてきました。",
+  ["におい", "{味|あじ}", "{音|おと}"],
+  "Une bonne odeur de curry est arrivée de la cuisine.",
+  "Ce qui vient de la cuisine jusqu'à nous : une **odeur** → **においがする** + 〜てくる. "
+  "{味|あじ} (le goût) se sent dans la bouche, pas de loin. Un curry ne fait pas de « bon bruit ».",
+  ["〜がする", "におい / {味|あじ}", "〜てくる"])
+
+R(96, ["v4-58"], UN,
+  "ゆでたまごの{作|つく}り{方|かた}：たまごを{水|みず}から{十分|じゅっぷん}ぐらい＿、からをむきます。",
+  ["ゆでて", "やいて", "いためて"],
+  "Recette des œufs durs : faire cuire les œufs une dizaine de minutes dans l'eau, puis les écaler.",
+  "Cuire **dans l'eau** : **ゆでる**. やく (griller) et いためる (faire sauter) ne se font pas dans l'eau. "
+  "La forme en て enchaîne les étapes d'une recette ; 〜{方|かた} = la manière de faire.",
+  ["ゆでる / やく / いためる", "〜{方|かた}", "forme en て (étapes)"])
+
+R(97, ["v4-58", "v4-80"], UN,
+  "このコーヒーは＿すぎて、{飲|の}めません。さとうを{入|い}れてもいいですか。",
+  ["にが", "にがい", "あま"],
+  "Ce café est trop amer, je ne peux pas le boire. Je peux mettre du sucre ?",
+  "Adjectif en い + **すぎる** : on enlève い → にが**すぎる**. "
+  "Il veut du sucre : le café est **amer**, pas trop sucré (あますぎる).",
+  ["〜すぎる", "にがい", "〜てもいいですか"])
+
+R(98, ["v4-58"], UN,
+  "{食事|しょくじ}を＿ながら、ゆっくり{話|はな}しましょう。",
+  ["し", "して", "する"],
+  "Parlons tranquillement en mangeant.",
+  "**〜ながら** (en même temps que) se met après le **radical** (forme en ます sans ます) : {食事|しょくじ}し**ながら**.",
+  ["〜ながら", "{食事|しょくじ}する"])
+
+R(99, ["v4-59"], UN,
+  "{国|くに}の{母|はは}から、こづつみが＿。",
+  ["とどきました", "とどけました", "とどいました"],
+  "J'ai reçu un colis de ma mère restée au pays.",
+  "**こづつみが** : le colis arrive tout seul → intransitif **とどく** (groupe 1 : とど**きました**). "
+  "とどける (livrer) demande quelqu'un qui livre et を.",
+  ["とどく / とどける", "〜から (provenance)"])
+
+R(100, ["v4-59", "v4-77"], UN,
+  "{試験|しけん}をうける{人|ひと}は、{五日|いつか}＿もうしこまなければなりません。",
+  ["までに", "まで", "の{間|あいだ}"],
+  "Ceux qui passent l'examen doivent s'inscrire avant le 5.",
+  "Une **date limite** pour une action ponctuelle : **〜までに**. まで (jusqu'à) s'emploie pour une action qui dure jusqu'à ce moment. "
+  "**〜なければならない** = obligation.",
+  ["〜までに / 〜まで", "〜なければならない", "もうしこむ"])
+
+R(101, ["v4-59"], DEUX,
+  "この{用紙|ようし}に{名前|なまえ}を＿、さんばんの{窓口|まどぐち}へ＿ください。",
+  [["{書|か}いて", "{出|だ}して"],
+   ["{書|か}いて", "{出|だ}させて"],
+   ["{書|か}いて", "{出|だ}すて"]],
+  "Écrivez votre nom sur ce formulaire et déposez-le au guichet numéro 3.",
+  "Deux actions à la suite : **forme en て**. Remettre un document : **{出|だ}す** → {出|だ}してください. "
+  "{出|だ}させて (faites-moi déposer) n'a pas de sens ; {出|だ}すて n'existe pas.",
+  ["forme en て", "〜てください", "{用紙|ようし} / {窓口|まどぐち}"])
+
+R(102, ["v4-59", "v4-45"], UN,
+  "{道|みち}でさいふをひろったので、けいさつに＿。",
+  ["とどけました", "とどきました", "とどけられました"],
+  "J'ai trouvé un portefeuille dans la rue, alors je l'ai rapporté à la police.",
+  "C'est moi qui apporte la chose : transitif **とどける** (rapporter, déposer). "
+  "とどく (arriver) n'a pas de sujet humain qui agit. Le passif とどけられる dirait que c'est moi qu'on a rapporté.",
+  ["とどける / とどく", "ひろう"])
+
+R(103, ["v4-59"], UN,
+  "{明日|あした}までにとどけたい＿、そくたつで{送|おく}ったほうがいいですよ。",
+  ["なら", "のに", "ても"],
+  "Si tu veux que ça arrive avant demain, tu ferais mieux de l'envoyer en express.",
+  "**〜なら** reprend la situation de l'autre pour donner un conseil (« si c'est le cas… »). "
+  "のに (pourtant) et ても (même si) rendent le conseil illogique.",
+  ["〜なら", "〜たほうがいい", "そくたつ"])
+
+R(104, ["v4-60"], DEUX,
+  "A：{頭|あたま}がいたいんです。　B：＿、{今日|きょう}は{早|はや}く{帰|かえ}っ＿どうですか。",
+  [["それなら", "たら"],
+   ["それで", "たら"],
+   ["それなら", "ても"],
+   ["ところで", "たら"]],
+  "A : J'ai mal à la tête. B : Dans ce cas, pourquoi ne pas rentrer tôt aujourd'hui ?",
+  "**それなら** = dans ce cas (on réagit à ce que l'autre vient de dire). それで raconte une suite, ところで change de sujet. "
+  "Conseil : **〜たらどうですか** ; 〜てもどうですか n'existe pas.",
+  ["それなら", "〜たらどうですか"])
+
+R(105, ["v4-60", "v4-73"], UN,
+  "{試験|しけん}、おつかれさまでした。＿、{来週|らいしゅう}の{旅行|りょこう}のことですが…",
+  ["ところで", "それで", "それに", "たとえば"],
+  "Bravo pour l'examen, tu as bien travaillé. Au fait, à propos du voyage de la semaine prochaine…",
+  "On **change de sujet** : **ところで** (au fait). それで (du coup), それに (en plus) et たとえば (par exemple) continuent le même sujet.",
+  ["ところで", "おつかれさまでした"])
+
+R(106, ["v4-60"], UN,
+  "{説明|せつめい}を{二|に}かい{聞|き}いても、＿{分|わ}かりませんでした。",
+  ["ちっとも", "かなり", "もちろん", "なるべく"],
+  "Même après avoir écouté l'explication deux fois, je n'ai rien compris du tout.",
+  "**ちっとも + négatif** = pas du tout. かなり (plutôt), もちろん (bien sûr) et なるべく (autant que possible) ne renforcent pas un négatif. "
+  "**〜ても** = même si / même après.",
+  ["ちっとも〜ない", "〜ても"])
+
+R(107, ["v4-60"], DEUX,
+  "{体|からだ}のために、＿エレベーターを{使|つか}わない＿しています。",
+  [["なるべく", "ように"],
+   ["なるべく", "ために"],
+   ["ちっとも", "ように"]],
+  "Pour ma santé, j'évite autant que possible de prendre l'ascenseur.",
+  "**なるべく** (autant que possible) + **〜ないようにしている** (faire attention à ne pas). "
+  "ちっとも demande un négatif simple (ちっとも{使|つか}わない), pas un effort. ために ne forme pas l'expression 〜ようにする.",
+  ["なるべく", "〜ようにする"])
+
+R(108, ["v4-60"], UN,
+  "このレストランは{安|やす}いし、＿おいしいです。",
+  ["それに", "しかし", "それで", "それなら"],
+  "Ce restaurant est bon marché, et en plus il est bon.",
+  "**〜し、それに** = et en plus (on ajoute un autre point positif). しかし marque une opposition, "
+  "それで une conséquence, それなら une réaction à ce que l'autre dit.",
+  ["〜し", "それに"])
+
+
+# ---------------------------------------------------------------- bloc 13 (leçons 61 à 65)
+R(109, ["v4-61", "v4-46"], UN,
+  "{私|わたし}のしゅみは、{古|ふる}いまんがを{集|あつ}める＿です。",
+  ["こと", "もの", "ところ"],
+  "Mon passe-temps, c'est de collectionner de vieux mangas.",
+  "Pour dire **ce qu'on fait** comme loisir : **しゅみは + verbe + ことです** (こと transforme l'action en nom). "
+  "もの (une chose) et ところ (un endroit) ne désignent pas une activité.",
+  ["しゅみは〜ことだ", "{集|あつ}める"])
+
+R(110, ["v4-61"], DEUX,
+  "{弟|おとうと}は{日本|にほん}のれきし＿きょうみ＿あります。",
+  [["に", "が"],
+   ["を", "が"],
+   ["に", "を"],
+   ["が", "に"]],
+  "Mon petit frère s'intéresse à l'histoire du Japon.",
+  "Expression fixe : **〜にきょうみがある** (avoir de l'intérêt **pour** …). L'intérêt « existe » : が avec ある ; を ne va pas avec ある.",
+  ["〜にきょうみがある", "れきし"])
+
+R(111, ["v4-61"], DEUX,
+  "{休|やす}みの{日|ひ}は、おまつりを＿、つりをし＿します。",
+  [["{見物|けんぶつ}したり", "たり"],
+   ["{見物|けんぶつ}して", "たり"],
+   ["{見物|けんぶつ}したり", "て"]],
+  "Les jours de congé, je vais voir des fêtes, je vais à la pêche, ce genre de choses.",
+  "Donner des exemples d'activités : **〜たり〜たりする**, avec たり **aux deux** verbes. "
+  "Mélanger て et たり ne forme pas l'expression.",
+  ["〜たり〜たりする", "{見物|けんぶつ}する / つり"])
+
+R(112, ["v4-61", "v4-63"], DEUX,
+  "{明日|あした}、{晴|は}れ＿、ハイキングに{行|い}く＿です。",
+  [["たら", "つもり"],
+   ["ても", "つもり"],
+   ["たら", "ため"],
+   ["ば", "つもり"]],
+  "Demain, s'il fait beau, j'ai l'intention d'aller faire une randonnée.",
+  "**〜たら** = s'il… (condition). 〜ても (même si) rend la phrase illogique. "
+  "**〜つもりです** = intention. 〜ためです exprime un but ou une cause. {晴|は}れる + ば donne {晴|は}れ**れ**ば, pas {晴|は}れば.",
+  ["〜たら / 〜ば", "〜つもり"])
+
+R(113, ["v4-61", "v4-80"], UN,
+  "この{小説|しょうせつ}を{読|よ}み＿ら、かしてあげますね。",
+  ["{終|お}わった", "{始|はじ}めた", "すぎた"],
+  "Quand j'aurai fini de lire ce roman, je te le prêterai.",
+  "On prête un livre **une fois fini** : radical + **{終|お}わる** + 〜たら. "
+  "{読|よ}み{始|はじ}めたら (quand je commencerai à le lire) et {読|よ}みすぎたら (si je le lis trop) ne vont pas.",
+  ["〜{終|お}わる", "〜たら", "〜てあげる"])
+
+R(114, ["v4-62", "v4-61"], DEUX,
+  "{京都|きょうと}では{旅館|りょかん}に{二|ふた}ばん＿、{有名|ゆうめい}なおてらを＿しました。",
+  [["とまって", "{見物|けんぶつ}"],
+   ["とめて", "{見物|けんぶつ}"],
+   ["とまって", "{見送|みおく}り"]],
+  "À Kyoto, j'ai passé deux nuits dans une auberge japonaise et j'ai visité des temples célèbres.",
+  "Passer la nuit quelque part : **〜にとまる** (intransitif) ; とめる (garer, arrêter) demande を. "
+  "Visiter en touriste : **{見物|けんぶつ}する**. {見送|みおく}る = accompagner quelqu'un qui part.",
+  ["とまる / とめる", "{見物|けんぶつ}する"])
+
+R(115, ["v4-62"], UN,
+  "＿のきっぷを{買|か}うと、かたみちを{二|に}まい{買|か}うより{安|やす}いです。",
+  ["おうふく", "かたみち", "{特急|とっきゅう}"],
+  "Si on achète un aller-retour, c'est moins cher que deux allers simples.",
+  "Comparer **un aller-retour** (おうふく) à deux allers simples (かたみち). "
+  "**〜と** = si / quand (conséquence automatique) ; **〜より** = que (comparaison). {特急|とっきゅう} est un type de train.",
+  ["おうふく / かたみち", "〜と (condition)", "〜より"])
+
+R(116, ["v4-62"], UN,
+  "{私|わたし}はまだ{一度|いちど}も{海外|かいがい}へ＿ことがありません。",
+  ["{行|い}った", "{行|い}って", "{行|い}き"],
+  "Je ne suis encore jamais allé à l'étranger.",
+  "Expérience : **forme en た + ことがある** ; au négatif avec **{一度|いちど}も** = jamais. "
+  "Ni la forme en て ni le radical ne se mettent devant こと.",
+  ["〜たことがある", "{一度|いちど}も + négatif"])
+
+R(117, ["v4-62", "v4-78"], DEUX,
+  "{山|やま}の{上|うえ}から{見|み}た＿は、ほんとうに＿。",
+  [["けしき", "すばらしかったです"],
+   ["けしき", "すばらしいでした"],
+   ["けしき", "あさかったです"],
+   ["{天気|てんき}よほう", "すばらしかったです"]],
+  "Le paysage vu du sommet de la montagne était vraiment magnifique.",
+  "Ce qu'on voit d'en haut : **けしき**. Adjectif en い au passé poli : すばらし**かったです** (jamais 〜いでした). "
+  "あさい (peu profond) ne qualifie pas un paysage.",
+  ["けしき", "passé des adjectifs en い", "すばらしい"])
+
+R(118, ["v4-62"], DEUX,
+  "{東京駅|とうきょうえき}へ{行|い}きたい＿、{東京駅|とうきょうえき}＿のバスに{乗|の}ってください。",
+  [["なら", "{行|ゆ}き"],
+   ["のに", "{行|ゆ}き"],
+   ["なら", "{中|ちゅう}"],
+   ["ても", "{行|ゆ}き"]],
+  "Si vous voulez aller à la gare de Tokyo, prenez le bus en direction de la gare de Tokyo.",
+  "**〜なら** reprend le souhait de l'autre pour le conseiller. のに et ても rendent le conseil illogique. "
+  "La destination d'un bus ou d'un train : **〜{行|ゆ}き**. 〜{中|ちゅう} = en cours de.",
+  ["〜なら", "〜{行|ゆ}き"])
+
+R(119, ["v4-63"], UN,
+  "{天気|てんき}よほうによると、{明日|あした}は＿そうです。",
+  ["{晴|は}れる", "{晴|は}れて", "{晴|は}れた"],
+  "D'après la météo, il fera beau demain.",
+  "**〜によると … そうだ** (on dit que) : forme simple + そうです. "
+  "Pour {明日|あした}, forme non passée : {晴|は}れるそうです. {晴|は}れたそうです parlerait du passé.",
+  ["〜によると〜そうだ", "{晴|は}れる", "{天気|てんき}よほう"])
+
+R(120, ["v4-63"], UN,
+  "{夜|よる}の{空|そら}に、ほしが＿のが{見|み}えます。",
+  ["{光|ひか}っている", "{光|ひか}って", "{光|ひか}らせている"],
+  "Dans le ciel de la nuit, on voit les étoiles briller.",
+  "**〜のが{見|み}える** = on voit (quelque chose en train de se passer) : forme simple + の. "
+  "Les étoiles brillent d'elles-mêmes : **{光|ひか}る** + 〜ている. {光|ひか}らせる (faire briller) demande quelqu'un.",
+  ["〜のが{見|み}える", "{光|ひか}る + 〜ている"])
+
+R(121, ["v4-63"], DEUX,
+  "じしんが＿ら、あわてないで、つくえの{下|した}に＿ください。",
+  [["おきた", "{入|はい}って"],
+   ["おこした", "{入|はい}って"],
+   ["おきた", "{入|い}れて"],
+   ["おきる", "{入|はい}って"]],
+  "En cas de tremblement de terre, ne paniquez pas et mettez-vous sous une table.",
+  "Un séisme **se produit** : **じしんがおきる** (intransitif), et 〜たら se forme sur おきた. おこす (provoquer) demande を. "
+  "Se mettre dessous soi-même : **{入|はい}る** ; {入|い}れる (mettre quelque chose) demande un objet.",
+  ["おきる / おこす", "{入|はい}る / {入|い}れる", "〜たら"])
+
+R(122, ["v4-63"], DEUX,
+  "{空|そら}が＿きましたね。{雨|あめ}が{降|ふ}り＿です。",
+  [["くもって", "そう"],
+   ["くもらせて", "そう"],
+   ["くもって", "よう"]],
+  "Le ciel se couvre. On dirait qu'il va pleuvoir.",
+  "Le ciel se couvre tout seul : **くもる** + 〜てくる (ça commence). "
+  "Ce qu'on voit va arriver : **radical + そうだ** → {降|ふ}りそう. ようだ se met après une forme complète ({降|ふ}るようです).",
+  ["くもる + 〜てくる", "〜そうだ (apparence)"])
+
+R(123, ["v4-63", "v4-56"], UN,
+  "{近所|きんじょ}で{火事|かじ}があって、{古|ふる}い{家|いえ}が{一|ひと}つ＿しまいました。",
+  ["もえて", "もやして", "やいて"],
+  "Il y a eu un incendie dans le quartier, et une vieille maison a brûlé.",
+  "**{家|いえ}が** : la maison brûle → intransitif **もえる** + 〜てしまう. "
+  "もやす (brûler quelque chose) et やく (faire griller) demandent を.",
+  ["もえる / もやす", "{火事|かじ}", "〜てしまう"])
+
+R(124, ["v4-64", "v4-74"], UN,
+  "{日本|にほん}では、お{正月|しょうがつ}にじんじゃへ{行|い}く＿があります。",
+  ["しゅうかん", "きそく", "けいけん", "ゆめ"],
+  "Au Japon, on a l'habitude d'aller au sanctuaire au Nouvel An.",
+  "Une coutume d'un pays : **しゅうかん**. きそく est un règlement obligatoire, けいけん une expérience vécue, ゆめ un rêve.",
+  ["しゅうかん / きそく", "お{正月|しょうがつ} / じんじゃ"])
+
+R(125, ["v4-64"], DEUX,
+  "まだ＿を{着|き}た＿がないので、{一度|いちど}{着|き}てみたいです。",
+  [["{着物|きもの}", "こと"],
+   ["{着物|きもの}", "もの"],
+   ["おてら", "こと"],
+   ["{着物|きもの}", "ところ"]],
+  "Je n'ai encore jamais porté de kimono, alors j'aimerais en porter un une fois.",
+  "Ce qu'on porte : **{着物|きもの}** ({着|き}る). Expérience : **〜たことがない**. "
+  "**〜てみたい** = avoir envie d'essayer.",
+  ["{着物|きもの}", "〜たことがない", "〜てみたい"])
+
+R(126, ["v4-64"], UN,
+  "{日本|にほん}では、あいさつをする＿、よくおじぎをします。",
+  ["とき", "のに", "まで"],
+  "Au Japon, quand on se salue, on s'incline souvent.",
+  "**〜とき** = quand (moment où l'on fait quelque chose). のに (pourtant) et まで (jusqu'à) ne vont pas.",
+  ["〜とき", "おじぎ / あいさつ"])
+
+R(127, ["v4-64"], UN,
+  "むかし、この{町|まち}にはたくさんのおてらが＿そうです。",
+  ["あった", "ある", "あって"],
+  "Il paraît qu'autrefois, il y avait beaucoup de temples dans cette ville.",
+  "**むかし** (autrefois) demande le passé : あった. **〜そうだ** (on dit que) se met après la forme simple.",
+  ["むかし + passé", "〜そうだ (rumeur)"])
+
+R(128, ["v4-64", "v4-72"], UN,
+  "{部長|ぶちょう}のけっこんしきで、{私|わたし}たちはおいわいの{品物|しなもの}を＿。",
+  ["さしあげました", "くださいました", "いただきました", "くれました"],
+  "Au mariage du chef, nous lui avons offert un cadeau.",
+  "C'est **nous** qui donnons à une personne respectée : modestie **さしあげる**. "
+  "くださる et くれる : quelqu'un me donne ; いただく : je reçois.",
+  ["さしあげる / いただく / くださる", "おいわい"])
+
+R(129, ["v4-65"], UN,
+  "{試合|しあい}にかてる＿、{毎日|まいにち}がんばっています。",
+  ["ように", "ために", "のに"],
+  "Je fais de mon mieux tous les jours pour pouvoir gagner le match.",
+  "Après un **potentiel** (かてる), le but s'exprime avec **〜ように**, pas ために. のに (pourtant) n'est pas un but.",
+  ["〜ように / 〜ために", "かつ (potentiel)", "がんばる"])
+
+R(130, ["v4-65"], DEUX,
+  "{兄|あに}はチームのみんな＿キャプテンに＿。",
+  [["に", "えらばれました"],
+   ["に", "えらびました"],
+   ["を", "えらばれました"],
+   ["が", "えらばれました"]],
+  "Mon grand frère a été choisi comme capitaine par toute l'équipe.",
+  "Celui qui subit l'action est le sujet ({兄|あに}は) et celui qui agit prend **に** : **passif** えらばれました. "
+  "Avec に + forme active (えらびました), la phrase ne tient pas.",
+  ["passif", "えらぶ"])
+
+R(131, ["v4-65"], DEUX,
+  "{父|ちち}が{試合|しあい}を＿に{来|き}て＿。",
+  [["おうえんし", "くれました"],
+   ["おうえんし", "あげました"],
+   ["おうえんして", "くれました"],
+   ["おうえん", "もらいました"]],
+  "Mon père est venu m'encourager au match.",
+  "But d'un déplacement : **radical + に{来|く}る** → おうえんしに{来|く}る. "
+  "Mon père fait cela **pour moi** et il est sujet : **〜てくれる**. 〜てあげる irait dans l'autre sens.",
+  ["radical + に{来|く}る", "〜てくれる", "おうえんする"])
+
+R(132, ["v4-65"], DEUX,
+  "{日本|にほん}では、スポーツ＿{中|なか}でやきゅうがいちばん{人気|にんき}＿あります。",
+  [["の", "が"],
+   ["が", "が"],
+   ["の", "を"],
+   ["の", "に"]],
+  "Au Japon, parmi les sports, c'est le baseball qui est le plus populaire.",
+  "**〜の{中|なか}で** = parmi. **{人気|にんき}がある** = être populaire (comme きょうみがある).",
+  ["〜の{中|なか}でいちばん", "{人気|にんき}がある"])
+
+R(133, ["v4-65", "v4-46"], UN,
+  "{毎日|まいにち}プールに{通|かよ}って、やっと{百|ひゃく}メートル＿ようになりました。",
+  ["{泳|およ}げる", "{泳|およ}げた", "{泳|およ}いで"],
+  "Je suis allé à la piscine tous les jours, et j'ai enfin réussi à nager cent mètres.",
+  "Une capacité nouvelle : **potentiel + ようになる** → {泳|およ}げるようになりました. "
+  "Pas de passé ni de forme en て devant ように.",
+  ["potentiel + ようになる", "やっと", "{通|かよ}う"])
+
+
 # ---------------------------------------------------------------- contrôles et écriture
 def plain(s): return re.sub(r'\{([^|{}]+)\|[^{}]+\}', r'\1', s or '').replace('**', '').replace('==', '')
 def stem(jp):
