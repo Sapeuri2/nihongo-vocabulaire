@@ -1328,5 +1328,465 @@
     "fr": "Je suis allé à la piscine tous les jours, et j'ai enfin réussi à nager cent mètres.",
     "explain": "Une capacité nouvelle : **potentiel + ようになる** → {泳|およ}げるようになりました. Pas de passé ni de forme en て devant ように.",
     "notions": ["potentiel + ようになる", "やっと", "{通|かよ}う"]
+  },
+  {
+    "id": "v4-r134",
+    "q": "Complète la phrase.",
+    "jp": "エアコンのスイッチが＿いるのに、{部屋|へや}がちっともすずしくなりません。",
+    "choices": ["{入|はい}って", "{入|い}れて", "{入|はい}りて"],
+    "a": 0,
+    "fr": "La clim est allumée, et pourtant la pièce ne se rafraîchit pas du tout.",
+    "explain": "**スイッチが** : intransitif **{入|はい}る** + 〜ている (état : c'est allumé). {入|い}れる (allumer) demande を. {入|はい}る est du groupe 1 : {入|はい}**って**. **〜のに** = pourtant ; **ちっとも + négatif** = pas du tout.",
+    "notions": ["{入|はい}る / {入|い}れる", "〜のに", "ちっとも〜ない"]
+  },
+  {
+    "id": "v4-r135",
+    "q": "Complète les deux trous.",
+    "jp": "{分|わ}からないことばは、インターネット＿しらべ＿ください。",
+    "choices": [["で", "てみて"], ["に", "てみて"], ["を", "てみて"]],
+    "a": 0,
+    "fr": "Les mots que tu ne comprends pas, essaie de les chercher sur Internet.",
+    "explain": "L'outil ou le moyen : **で** (インターネットで). を marque déjà ことば, に n'indique pas le moyen. **〜てみる** = essayer de faire.",
+    "notions": ["で (moyen)", "しらべる", "〜てみる"]
+  },
+  {
+    "id": "v4-r136",
+    "q": "Complète les deux trous.",
+    "jp": "この{電子|でんし}レンジの{使|つか}い＿が{分|わ}からないので、＿もらえませんか。",
+    "choices": [["{方|かた}", "{教|おし}えて"], ["{方|かた}", "{習|なら}って"], ["もの", "{教|おし}えて"]],
+    "a": 0,
+    "fr": "Je ne sais pas comment utiliser ce micro-ondes : tu pourrais me l'expliquer ?",
+    "explain": "**radical + {方|かた}** = la manière de : {使|つか}い{方|かた}. Je demande à l'autre de m'apprendre : **〜て + もらえませんか** avec {教|おし}える (enseigner). {習|なら}う (apprendre soi-même) irait dans l'autre sens.",
+    "notions": ["〜{方|かた}", "〜てもらえませんか", "{教|おし}える / {習|なら}う"]
+  },
+  {
+    "id": "v4-r137",
+    "q": "Complète la phrase.",
+    "jp": "このドアは{前|まえ}に{立|た}つ＿、{自動|じどう}で{開|あ}きます。",
+    "choices": ["と", "のに", "まで"],
+    "a": 0,
+    "fr": "Cette porte s'ouvre automatiquement quand on se met devant.",
+    "explain": "Conséquence **automatique** (à chaque fois) : **forme du dictionnaire + と**. のに (pourtant) et まで (jusqu'à) ne vont pas. **ドアが{開|あ}く** est intransitif : elle s'ouvre toute seule.",
+    "notions": ["〜と (conséquence)", "{自動|じどう}", "{開|あ}く"]
+  },
+  {
+    "id": "v4-r138",
+    "q": "Complète la phrase.",
+    "jp": "{授業|じゅぎょう}{中|ちゅう}は、けいたいを＿ください。",
+    "choices": ["{使|つか}わないで", "{使|つか}わなくて", "{使|つか}っても"],
+    "a": 0,
+    "fr": "Pendant le cours, n'utilisez pas votre portable, s'il vous plaît.",
+    "explain": "Demander de **ne pas** faire : **〜ないでください**. 〜なくてください et 〜てもください n'existent pas. **〜{中|ちゅう}** = pendant (le cours en cours).",
+    "notions": ["〜ないでください", "〜{中|ちゅう}", "けいたい"]
+  },
+  {
+    "id": "v4-r139",
+    "q": "Complète la phrase.",
+    "jp": "その{試合|しあい}は、{明日|あした}の{夜|よる}テレビで＿そうです。",
+    "choices": ["ほうそうされる", "ほうそうさせる", "ほうそうされた"],
+    "a": 0,
+    "fr": "Il paraît que ce match sera diffusé demain soir à la télé.",
+    "explain": "Le match **est diffusé** (on ne dit pas qui diffuse) : **passif** ほうそうされる. ほうそうさせる (faire diffuser) n'a pas de sens. **{明日|あした}** demande une forme non passée devant そうです.",
+    "notions": ["passif", "〜そうだ (rumeur)", "ほうそうする"]
+  },
+  {
+    "id": "v4-r140",
+    "q": "Complète la phrase.",
+    "jp": "きのう、{駅|えき}の{近|ちか}くで{大|おお}きい＿がありました。けがをした{人|ひと}もいるそうです。",
+    "choices": ["じけん", "わだい", "こうこく", "じょうほう"],
+    "a": 0,
+    "fr": "Hier, il y a eu un grave incident près de la gare. Il paraît qu'il y a aussi des blessés.",
+    "explain": "Un événement grave avec des blessés : **じけん**. わだい (sujet de conversation), こうこく (publicité) et じょうほう (information) ne « se produisent » pas avec des blessés.",
+    "notions": ["じけん", "〜があった", "〜そうだ"]
+  },
+  {
+    "id": "v4-r141",
+    "q": "Complète la phrase.",
+    "jp": "{来週|らいしゅう}の{会議|かいぎ}で、{私|わたし}が{研究|けんきゅう}のけっかを＿ことになりました。",
+    "choices": ["はっぴょうする", "はっぴょうした", "はっぴょうして"],
+    "a": 0,
+    "fr": "Il a été décidé que je présenterais les résultats de la recherche à la réunion de la semaine prochaine.",
+    "explain": "**〜ことになる** (c'est décidé, pas par moi) se met après la forme **du dictionnaire** : はっぴょうする.",
+    "notions": ["〜ことになる", "はっぴょうする", "けっか"]
+  },
+  {
+    "id": "v4-r142",
+    "q": "Complète la phrase.",
+    "jp": "{駅|えき}で{有名人|ゆうめいじん}＿{会|あ}って、びっくりしました。",
+    "choices": ["に", "を", "へ"],
+    "a": 0,
+    "fr": "J'ai croisé une célébrité à la gare, j'ai été surpris.",
+    "explain": "Rencontrer quelqu'un : **〜に{会|あ}う** (jamais を). へ indique une direction. **〜て** donne ici la cause de la surprise.",
+    "notions": ["〜に{会|あ}う", "びっくりする", "forme en て (cause)"]
+  },
+  {
+    "id": "v4-r143",
+    "q": "Complète les deux trous.",
+    "jp": "テレビの＿を{見|み}て、このシャンプーを{買|か}って＿。",
+    "choices": [["こうこく", "みました"], ["こうこく", "ありました"], ["きしゃ", "みました"]],
+    "a": 0,
+    "fr": "J'ai vu la pub à la télé, alors j'ai essayé d'acheter ce shampoing.",
+    "explain": "Ce qui donne envie d'acheter à la télé : **こうこく** (publicité) ; きしゃ est un journaliste. **〜てみる** = essayer. 〜てあります demande が et un objet, pas une action de moi.",
+    "notions": ["こうこく", "〜てみる"]
+  },
+  {
+    "id": "v4-r144",
+    "q": "Complète les deux trous.",
+    "jp": "{子|こ}どもたち＿、せんそうの＿{世界|せかい}を{作|つく}りたいです。",
+    "choices": [["のために", "ない"], ["のために", "なくて"], ["のために", "ありません"]],
+    "a": 0,
+    "fr": "Pour les enfants, je veux construire un monde sans guerre.",
+    "explain": "**nom + のために** = pour (au profit de). Devant un nom, la forme **simple** : せんそうの**ない**{世界|せかい} (dans une proposition relative, が devient souvent の). Ni なくて ni ありません ne se mettent devant un nom.",
+    "notions": ["〜のために", "relative (の = が)", "せんそう / へいわ"]
+  },
+  {
+    "id": "v4-r145",
+    "q": "Complète la phrase.",
+    "jp": "この{国|くに}の{人口|じんこう}は、{毎年|まいとし}{少|すこ}しずつ＿います。",
+    "choices": ["へって", "へらして", "へりって"],
+    "a": 0,
+    "fr": "La population de ce pays diminue un peu chaque année.",
+    "explain": "**{人口|じんこう}は** : la population diminue d'elle-même → intransitif **へる** + 〜ている (un changement en cours). へらす (réduire quelque chose) demande を. へる est du groupe 1 : へ**って**.",
+    "notions": ["へる / へらす", "〜ずつ", "〜ている"]
+  },
+  {
+    "id": "v4-r146",
+    "q": "Complète les deux trous.",
+    "jp": "{会議|かいぎ}で、{日本|にほん}のけいざい＿、みんなの＿を{聞|き}きました。",
+    "choices": [["について", "{意見|いけん}"], ["にとって", "{意見|いけん}"], ["について", "ゆめ"]],
+    "a": 0,
+    "fr": "À la réunion, nous avons écouté l'avis de chacun sur l'économie japonaise.",
+    "explain": "Le sujet : **〜について** ; 〜にとって = du point de vue de. Ce qu'on demande en réunion : **{意見|いけん}** (avis), pas ゆめ (rêve).",
+    "notions": ["〜について", "{意見|いけん}", "けいざい"]
+  },
+  {
+    "id": "v4-r147",
+    "q": "Complète la phrase.",
+    "jp": "ぎじゅつが＿、せいかつがとても{便利|べんり}になりました。",
+    "choices": ["{進|すす}んで", "{進|すす}めて", "{進|すす}んだのに"],
+    "a": 0,
+    "fr": "La technique a progressé, et la vie est devenue très pratique.",
+    "explain": "**ぎじゅつが** : la technique avance d'elle-même → intransitif **{進|すす}む** ; {進|すす}める demande を. La forme en て donne la cause ; のに (pourtant) contredit le résultat positif.",
+    "notions": ["{進|すす}む / {進|すす}める", "forme en て (cause)", "〜になる"]
+  },
+  {
+    "id": "v4-r148",
+    "q": "Complète les deux trous.",
+    "jp": "{日本|にほん}の＿にも、{大分|だいぶ}なれて＿。",
+    "choices": [["せいかつ", "きました"], ["せいかつ", "みました"], ["ぼうえき", "きました"]],
+    "a": 0,
+    "fr": "Je me suis pas mal habitué à la vie au Japon.",
+    "explain": "S'habituer **à la vie quotidienne** : せいかつになれる ; ぼうえき (commerce extérieur) n'a pas de sens ici. **〜てくる** : un changement qui s'est fait peu à peu jusqu'à maintenant. 〜てみる (essayer) ne va pas avec なれる.",
+    "notions": ["〜になれる", "〜てくる", "{大分|だいぶ}"]
+  },
+  {
+    "id": "v4-r149",
+    "q": "Complète la phrase.",
+    "jp": "{引|ひ}っこしたので、{近所|きんじょ}の{人|ひと}に＿に{行|い}きました。",
+    "choices": ["あいさつ", "おみまい", "{見物|けんぶつ}"],
+    "a": 0,
+    "fr": "Comme j'ai emménagé, je suis allé me présenter aux voisins.",
+    "explain": "Au Japon, après un déménagement, on va **saluer** les voisins : **あいさつに{行|い}く**. おみまい, c'est pour un malade ; {見物|けんぶつ}, pour un lieu touristique. **nom + に{行|い}く** = aller pour.",
+    "notions": ["{近所|きんじょ}", "nom + に{行|い}く", "あいさつ"]
+  },
+  {
+    "id": "v4-r150",
+    "q": "Complète les deux trous.",
+    "jp": "{駅|えき}を{出|で}たら、{道|みち}の{右|みぎ}＿を{歩|ある}いて、{二|ふた}つ{目|め}のかど＿まがってください。",
+    "choices": [["がわ", "を"], ["へん", "を"], ["がわ", "が"]],
+    "a": 0,
+    "fr": "En sortant de la gare, marchez sur le côté droit de la rue, puis tournez au deuxième coin.",
+    "explain": "Le côté d'une rue : **{右|みぎ}がわ**. へん veut dire « les environs ». Tourner à un coin : **かどをまがる** (を = l'endroit qu'on passe). が ferait du coin le sujet.",
+    "notions": ["〜がわ", "かどをまがる", "〜{目|め}"]
+  },
+  {
+    "id": "v4-r151",
+    "q": "Complète la phrase.",
+    "jp": "このさかはとても{急|きゅう}で、{歩|ある}き＿です。",
+    "choices": ["にくい", "やすい", "すぎ"],
+    "a": 0,
+    "fr": "Cette côte est très raide, c'est difficile d'y marcher.",
+    "explain": "Une pente raide → **difficile** à … : radical + **にくい**. 〜やすい (facile) contredit la pente. {歩|ある}きすぎです (on marche trop) ne décrit pas la côte.",
+    "notions": ["〜にくい / 〜やすい", "さか"]
+  },
+  {
+    "id": "v4-r152",
+    "q": "Complète les deux trous.",
+    "jp": "コンサートの{会場|かいじょう}＿、{車|くるま}で{来|こ}ない＿ください。",
+    "choices": [["には", "で"], ["では", "で"], ["には", "ても"]],
+    "a": 0,
+    "fr": "Ne venez pas en voiture au lieu du concert, s'il vous plaît.",
+    "explain": "Destination de {来|く}る : **に** (+ は pour le thème) ; では marque le lieu d'une action. Demander de ne pas faire : **〜ないでください**.",
+    "notions": ["〜には (destination)", "〜ないでください", "{会場|かいじょう}"]
+  },
+  {
+    "id": "v4-r153",
+    "q": "Complète les deux trous.",
+    "jp": "いなかの＿が、{都市|とし}＿{空気|くうき}がきれいです。",
+    "choices": [["ほう", "より"], ["ほう", "ほど"], ["ほど", "より"]],
+    "a": 0,
+    "fr": "À la campagne, l'air est plus pur qu'en ville.",
+    "explain": "Comparaison : **AのほうがBより〜** (A est plus … que B). ほど ne s'emploie qu'avec un négatif.",
+    "notions": ["〜のほうが〜より", "いなか / {都市|とし}", "{空気|くうき}"]
+  },
+  {
+    "id": "v4-r154",
+    "q": "Complète la phrase.",
+    "jp": "このジェットコースターは、{百二十|ひゃくにじゅう}センチ＿でなければ{乗|の}れません。",
+    "choices": ["{以上|いじょう}", "{以下|いか}", "まで"],
+    "a": 0,
+    "fr": "Pour monter dans ces montagnes russes, il faut mesurer au moins 1,20 m.",
+    "explain": "**〜でなければ〜ない** = il faut être … pour. Une taille minimale : **{以上|いじょう}** (… et plus). {以下|いか} voudrait dire « 1,20 m ou moins » : les grands ne pourraient pas monter.",
+    "notions": ["{以上|いじょう} / {以下|いか}", "〜なければ〜ない", "potentiel"]
+  },
+  {
+    "id": "v4-r155",
+    "q": "Complète la phrase.",
+    "jp": "{前|まえ}から{三|さん}＿のせきにすわってください。",
+    "choices": ["ばんめ", "ばい", "ずつ"],
+    "a": 0,
+    "fr": "Asseyez-vous à la troisième place en partant de l'avant.",
+    "explain": "Un rang : **〜ばんめ** ({三|さん}ばんめ = le troisième). 〜ばい (fois plus) et 〜ずつ (chacun) ne donnent pas une place.",
+    "notions": ["〜ばんめ", "せき", "〜から"]
+  },
+  {
+    "id": "v4-r156",
+    "q": "Complète la phrase.",
+    "jp": "このにもつの＿は{何|なん}キロですか。",
+    "choices": ["{重|おも}さ", "{長|なが}さ", "{高|たか}さ", "{大|おお}きさ"],
+    "a": 0,
+    "fr": "Combien pèse ce bagage (en kilos) ?",
+    "explain": "Des kilos mesurent un **poids** : **{重|おも}さ** (adjectif en い → さ = nom). {長|なが}さ (longueur), {高|たか}さ (hauteur) et {大|おお}きさ (taille) ne se comptent pas en kilos.",
+    "notions": ["adjectif + さ", "キロ"]
+  },
+  {
+    "id": "v4-r157",
+    "q": "Complète les deux trous.",
+    "jp": "{一人|ひとり}{五百円|ごひゃくえん}＿{六人|ろくにん}で、{合計|ごうけい}＿{円|えん}です。",
+    "choices": [["ずつ", "{三千|さんぜん}"], ["ずつ", "{三百|さんびゃく}"], ["ずつ", "{千|せん}"]],
+    "a": 0,
+    "fr": "Cinq cents yens par personne, pour six personnes : trois mille yens au total.",
+    "explain": "**〜ずつ** = … chacun. 500 × 6 = **{三千|さんぜん}{円|えん}** : c'est le **{合計|ごうけい}** (total).",
+    "notions": ["〜ずつ", "{合計|ごうけい}"]
+  },
+  {
+    "id": "v4-r158",
+    "q": "Complète la phrase.",
+    "jp": "{去年|きょねん}と＿と、{今年|ことし}は{人口|じんこう}が{十|じゅっ}パーセントふえました。",
+    "choices": ["くらべる", "くらべて", "くらべた"],
+    "a": 0,
+    "fr": "Par rapport à l'an dernier, la population a augmenté de dix pour cent cette année.",
+    "explain": "Expression fixe : **〜とくらべると** (si on compare avec …) : forme du dictionnaire + と. くらべてと et くらべたと n'existent pas.",
+    "notions": ["〜とくらべると", "パーセント", "ふえる"]
+  },
+  {
+    "id": "v4-r159",
+    "q": "Tu parles à ton professeur. Complète la phrase.",
+    "jp": "{先生|せんせい}、ケーキを{作|つく}りました。どうぞ＿ください。",
+    "choices": ["めしあがって", "いただいて", "めしあがり"],
+    "a": 0,
+    "fr": "Professeur, j'ai fait un gâteau. Servez-vous, je vous en prie.",
+    "explain": "Le professeur mange : verbe de **respect めしあがる** + 〜てください. いただく est la modestie (c'est moi qui mange). めしあがりください sans お n'existe pas (on dit おめしあがりください).",
+    "notions": ["めしあがる / いただく", "〜てください"]
+  },
+  {
+    "id": "v4-r160",
+    "q": "Complète la phrase.",
+    "jp": "{先生|せんせい}が＿とおり、{試験|しけん}はとてもむずかしかったです。",
+    "choices": ["おっしゃった", "もうした", "もうしあげた"],
+    "a": 0,
+    "fr": "Comme le professeur l'avait dit, l'examen était très difficile.",
+    "explain": "Le professeur parle : **respect おっしゃる**. もうす et もうしあげる sont la modestie, pour mes propres paroles. **〜たとおり** = comme (on l'avait dit).",
+    "notions": ["おっしゃる / もうす", "〜たとおり"]
+  },
+  {
+    "id": "v4-r161",
+    "q": "Tu parles à ton professeur. Complète la phrase.",
+    "jp": "{田中|たなか}さんの{新|あたら}しい{住所|じゅうしょ}を＿ですか。",
+    "choices": ["ごぞんじ", "ぞんじ", "おぞんじ"],
+    "a": 0,
+    "fr": "Connaissez-vous la nouvelle adresse de M. Tanaka ?",
+    "explain": "Demander si une personne respectée sait quelque chose : **ごぞんじですか** (respect de {知|し}っている). ぞんじる est la modestie (pour soi), et le préfixe est ご, pas お.",
+    "notions": ["ごぞんじ / ぞんじる", "〜ですか"]
+  },
+  {
+    "id": "v4-r162",
+    "q": "Tu parles à ton professeur. Complète la phrase.",
+    "jp": "{休|やす}みの{日|ひ}は、よく{何|なに}を＿か。",
+    "choices": ["なさいます", "いたします", "なさります", "いたされます"],
+    "a": 0,
+    "fr": "Que faites-vous souvent pendant vos jours de congé ?",
+    "explain": "Ce que **fait** le professeur : respect **なさる**, avec la forme en ます irrégulière **なさいます** (pas なさります). いたす est la modestie, pour moi. いたされる n'existe pas.",
+    "notions": ["なさる / いたす", "forme en ます de なさる"]
+  },
+  {
+    "id": "v4-r163",
+    "q": "Tu parles à ton professeur. Complète la phrase.",
+    "jp": "{先生|せんせい}、{昨日|きのう}はよく＿か。",
+    "choices": ["お{休|やす}みになりました", "お{休|やす}みしました", "お{休|やす}みいたしました"],
+    "a": 0,
+    "fr": "Professeur, avez-vous bien dormi hier soir ?",
+    "explain": "Respect : **お + radical + になる** → お{休|やす}みになる. お〜する et お〜いたす sont la modestie : pour ce que **je** fais pour quelqu'un.",
+    "notions": ["お〜になる (respect)", "お〜する (modestie)"]
+  },
+  {
+    "id": "v4-r164",
+    "q": "Tu te présentes à un client. Complète la phrase.",
+    "jp": "はじめまして。{田中|たなか}と＿。どうぞよろしくおねがいいたします。",
+    "choices": ["もうします", "おっしゃいます", "ございます"],
+    "a": 0,
+    "fr": "Enchanté. Je m'appelle Tanaka. Ravi de faire votre connaissance.",
+    "explain": "Dire son propre nom : modestie **〜ともうします**. おっしゃる est le respect (pour le nom des autres). ございます remplace ある / です, pas « s'appeler ».",
+    "notions": ["もうす / おっしゃる", "〜と (citation)"]
+  },
+  {
+    "id": "v4-r165",
+    "q": "Tu arrives en retard à un rendez-vous. Complète la phrase.",
+    "jp": "＿。{電車|でんしゃ}がおくれてしまって…。",
+    "choices": ["おまたせしました", "おかえりなさい", "おかげさまで", "おつかれさまでした"],
+    "a": 0,
+    "fr": "Désolé de t'avoir fait attendre. Le train a eu du retard…",
+    "explain": "En arrivant après l'autre : **おまたせしました**. おかえりなさい accueille quelqu'un qui rentre, おかげさまで répond à « comment ça va », おつかれさまでした remercie pour un travail. **〜てしまって** donne l'excuse.",
+    "notions": ["おまたせしました", "〜てしまう (excuse)"]
+  },
+  {
+    "id": "v4-r166",
+    "q": "Complète la phrase.",
+    "jp": "A：{試験|しけん}、どうでしたか。　B：＿、ごうかくできました。",
+    "choices": ["おかげさまで", "おめでとうございます", "どういたしまして", "おまたせしました"],
+    "a": 0,
+    "fr": "A : Alors, cet examen ? B : Grâce à vous, j'ai réussi.",
+    "explain": "Annoncer une bonne nouvelle à quelqu'un qui s'en inquiétait : **おかげさまで** (grâce à vous). おめでとう, c'est A qui le dira ; どういたしまして répond à un merci ; おまたせしました, à une attente.",
+    "notions": ["おかげさまで", "ごうかくできる (potentiel)"]
+  },
+  {
+    "id": "v4-r167",
+    "q": "Au bureau, A part avant ses collègues. Complète la phrase.",
+    "jp": "A：では、＿。　B：おつかれさまでした。",
+    "choices": ["おさきにしつれいします", "いってらっしゃい", "おじゃまします", "おかえりなさい"],
+    "a": 0,
+    "fr": "A : Bon, je m'en vais avant vous. B : Merci pour ton travail.",
+    "explain": "Partir du bureau avant les autres : **おさきにしつれいします** ; on lui répond おつかれさまでした. いってらっしゃい se dit à celui qui part (pas par lui), おじゃまします en entrant chez quelqu'un, おかえりなさい à celui qui rentre.",
+    "notions": ["おさきにしつれいします", "おつかれさまでした"]
+  },
+  {
+    "id": "v4-r168",
+    "q": "Complète la phrase.",
+    "jp": "{部長|ぶちょう}：{明日|あした}までにしりょうを{作|つく}っておいてください。　{私|わたし}：はい、＿。",
+    "choices": ["しょうちしました", "どういたしまして", "おせわになりました", "ようこそ"],
+    "a": 0,
+    "fr": "Le chef : Prépare les documents pour demain, s'il te plaît. Moi : Oui, entendu.",
+    "explain": "Accepter une consigne d'un supérieur : **しょうちしました** (entendu). どういたしまして répond à un merci, おせわになりました remercie pour une longue aide, ようこそ accueille.",
+    "notions": ["しょうちしました", "〜ておく", "〜までに"]
+  },
+  {
+    "id": "v4-r169",
+    "q": "Complète la phrase.",
+    "jp": "{一年間|いちねんかん}、いろいろ{教|おし}えて＿、ほんとうにおせわになりました。",
+    "choices": ["いただいて", "さしあげて", "いたして"],
+    "a": 0,
+    "fr": "Merci de m'avoir appris tant de choses pendant cette année, vous m'avez beaucoup aidé.",
+    "explain": "Recevoir un service d'une personne respectée : **〜ていただく** (modestie de 〜てもらう). 〜てさしあげる, c'est moi qui rends service ; いたす (faire) ne se met pas après une forme en て.",
+    "notions": ["〜ていただく", "おせわになりました"]
+  },
+  {
+    "id": "v4-r170",
+    "q": "Complète les deux trous.",
+    "jp": "{会社|かいしゃ}をやめた＿は、{家|いえ}から{遠|とお}かった＿です。",
+    "choices": [["りゆう", "から"], ["りゆう", "ので"], ["けっか", "から"]],
+    "a": 0,
+    "fr": "J'ai quitté l'entreprise parce qu'elle était loin de chez moi.",
+    "explain": "**〜りゆうは〜からです** = la raison, c'est que…. ので ne se met pas devant です. けっか (résultat) ne répond pas à « pourquoi ».",
+    "notions": ["りゆう", "〜からです / 〜ので"]
+  },
+  {
+    "id": "v4-r171",
+    "q": "Complète les deux trous.",
+    "jp": "この{試験|しけん}をもうしこむ＿は、{写真|しゃしん}が＿です。",
+    "choices": [["のに", "ひつよう"], ["ので", "ひつよう"], ["のに", "じゆう"]],
+    "a": 0,
+    "fr": "Pour s'inscrire à cet examen, il faut une photo.",
+    "explain": "**verbe + のに + ひつよう** = il faut … pour (ce qui est nécessaire à une action). ので (parce que) n'exprime pas ce but. じゆう (libre) ne va pas avec 写真が.",
+    "notions": ["〜のに (but) + ひつよう", "もうしこむ"]
+  },
+  {
+    "id": "v4-r172",
+    "q": "Complète la phrase.",
+    "jp": "{私|わたし}はその{計画|けいかく}＿はんたいです。お{金|かね}がかかりすぎますから。",
+    "choices": ["に", "を", "が"],
+    "a": 0,
+    "fr": "Je suis contre ce projet : il coûte trop cher.",
+    "explain": "**〜にはんたいだ / 〜にさんせいだ** = être contre / pour …, toujours avec **に**. **〜すぎる** : trop.",
+    "notions": ["〜にはんたい / さんせい", "〜すぎる"]
+  },
+  {
+    "id": "v4-r173",
+    "q": "Complète la phrase.",
+    "jp": "{今日|きょう}は＿な{日|ひ}なので、いつもより{高|たか}いレストランへ{行|い}きます。",
+    "choices": ["{特別|とくべつ}", "ふつう", "ひつよう"],
+    "a": 0,
+    "fr": "Aujourd'hui est un jour spécial, alors on va dans un restaurant plus cher que d'habitude.",
+    "explain": "Une raison d'aller dans un restaurant **plus cher que d'habitude** : un jour **{特別|とくべつ}**. ふつうな{日|ひ} (un jour normal) contredit いつもより ; ひつようなひ ne veut rien dire ici.",
+    "notions": ["{特別|とくべつ} / ふつう", "adjectif en な + nom", "いつもより"]
+  },
+  {
+    "id": "v4-r174",
+    "q": "Complète la phrase.",
+    "jp": "わかいうちに、いろいろな＿をしたいです。",
+    "choices": ["けいけん", "しゅうかん", "きそく", "りゆう"],
+    "a": 0,
+    "fr": "Tant que je suis jeune, je veux vivre toutes sortes d'expériences.",
+    "explain": "Vivre des choses : **けいけんをする**. しゅうかん (habitude), きそく (règlement) et りゆう (raison) ne se « font » pas. **〜うちに** = tant que, pendant que (c'est encore possible).",
+    "notions": ["けいけん", "〜うちに", "〜たい"]
+  },
+  {
+    "id": "v4-r175",
+    "q": "Complète la phrase.",
+    "jp": "{名前|なまえ}を＿ないように、もう{一度|いちど}{見|み}てください。",
+    "choices": ["まちがえ", "まちがい", "まちがえて"],
+    "a": 0,
+    "fr": "Vérifiez encore une fois pour ne pas vous tromper de nom.",
+    "explain": "**まちがえる** est un verbe (groupe 2) : forme en ない → まちがえ**ない**. まちがい est le **nom** (une erreur). **〜ないように** = pour ne pas.",
+    "notions": ["まちがえる / まちがい", "〜ないように"]
+  },
+  {
+    "id": "v4-r176",
+    "q": "Complète la phrase.",
+    "jp": "{父|ちち}が{行|い}けなかったので、{父|ちち}の＿に{母|はは}が{学校|がっこう}へ{行|い}きました。",
+    "choices": ["かわり", "かたち", "けっか"],
+    "a": 0,
+    "fr": "Mon père n'a pas pu y aller, alors c'est ma mère qui est allée à l'école à sa place.",
+    "explain": "**〜のかわりに** = à la place de. かたち (forme) et けっか (résultat) ne disent pas un remplacement.",
+    "notions": ["〜のかわりに", "potentiel négatif"]
+  },
+  {
+    "id": "v4-r177",
+    "q": "Complète la phrase.",
+    "jp": "{火事|かじ}の＿は、エレベーターを{使|つか}わないでください。",
+    "choices": ["{場合|ばあい}", "わけ", "ようす"],
+    "a": 0,
+    "fr": "En cas d'incendie, n'utilisez pas l'ascenseur.",
+    "explain": "**〜の{場合|ばあい}は** = en cas de (consignes, règlements). わけ (raison) et ようす (air, état) ne forment pas une condition.",
+    "notions": ["〜{場合|ばあい}は", "〜ないでください"]
+  },
+  {
+    "id": "v4-r178",
+    "q": "Complète les deux trous.",
+    "jp": "{田中|たなか}さんは{朝|あさ}から＿がおかしいです。{何|なに}かあった＿ですね。",
+    "choices": [["ようす", "よう"], ["かたち", "よう"], ["ようす", "ように"]],
+    "a": 0,
+    "fr": "M. Tanaka a un drôle d'air depuis ce matin. On dirait qu'il s'est passé quelque chose.",
+    "explain": "L'air, l'attitude de quelqu'un : **ようす**. Supposer d'après ce qu'on observe : **〜ようです** (on dirait que). ようにです n'existe pas ; かたち (forme) ne décrit pas une personne.",
+    "notions": ["ようす", "〜ようだ (supposition)", "おかしい"]
+  },
+  {
+    "id": "v4-r179",
+    "q": "Complète la phrase.",
+    "jp": "{昨日|きのう}{学校|がっこう}を{休|やす}んだ＿を{話|はな}してください。",
+    "choices": ["わけ", "ため", "{場合|ばあい}"],
+    "a": 0,
+    "fr": "Explique-moi pourquoi tu as manqué l'école hier.",
+    "explain": "La raison, l'explication de quelque chose : **わけ** (〜わけを{話|はな}す). ため ne s'emploie pas seul comme complément, {場合|ばあい} (cas) ne donne pas une raison.",
+    "notions": ["わけ", "proposition relative", "〜てください"]
   }
 ] }
